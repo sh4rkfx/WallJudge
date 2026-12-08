@@ -2,6 +2,17 @@
 
 Alle Änderungen an WallJudge. Jede User Story hat eine eigene Version ([Semantic Versioning](https://semver.org/lang/de/)): neue Funktion = Minor, Korrektur = Patch.
 
+## [0.3.0] – 2026-12-08
+
+Story 3 (#4): Boulder nachtragen und Rangliste
+
+### Hinzugefügt
+
+- Eingabe je Athlet und Boulder mit Chips „–“, 1 bis 9 und „10+“; unmögliche Werte werden erklärt statt übernommen.
+- „Kein Versuch“, „Nicht angetreten“ und Notiz für die Jury.
+- Zurück und Weiter in Rotationsreihenfolge.
+- Rangliste mit Gleichstandshinweis, Notizen und Regel-Satz der Runde; Ansage für Screenreader.
+
 ## [0.2.0] – 2026-12-08
 
 Story 2 (#3): Setup unter /walljudge
