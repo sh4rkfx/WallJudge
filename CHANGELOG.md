@@ -2,6 +2,16 @@
 
 Alle Änderungen an WallJudge. Jede User Story hat eine eigene Version ([Semantic Versioning](https://semver.org/lang/de/)): neue Funktion = Minor, Korrektur = Patch.
 
+## [0.11.0] – 2026-12-08
+
+Story 11 (#12): Logo, Metadaten und Weiterleitung
+
+### Hinzugefügt
+
+- WallJudge-Logo in der Kopfzeile, Größe je Layout und Zustand.
+- Favicon, Apple-Touch-Icon und Open-Graph-Bild aus dem App-Symbol.
+- `/wertung` leitet dauerhaft auf `/walljudge` um.
+
 ## [0.10.0] – 2026-12-08
 
 Story 10 (#11): Layouts für Handy, Tablet und Desktop

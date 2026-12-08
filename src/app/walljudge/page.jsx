@@ -11,6 +11,23 @@ import { App } from '../../walljudge/ui/App.jsx';
 export const metadata = {
   title: 'WallJudge',
   description: 'Boulder und Lead live werten – nach den Regeln von World Climbing 2026.',
+  icons: {
+    icon: [
+      { url: '/walljudge/icon.svg', type: 'image/svg+xml' },
+      { url: '/walljudge/icon-32.png', sizes: '32x32', type: 'image/png' },
+      { url: '/walljudge/icon-16.png', sizes: '16x16', type: 'image/png' },
+      { url: '/walljudge/icon-192.png', sizes: '192x192', type: 'image/png' },
+    ],
+    apple: [{ url: '/walljudge/apple-touch-icon.png', sizes: '180x180', type: 'image/png' }],
+  },
+  openGraph: {
+    title: 'WallJudge',
+    description: 'Boulder und Lead live werten – nach den Regeln von World Climbing 2026.',
+    url: '/walljudge',
+    locale: 'de_DE',
+    type: 'website',
+    images: [{ url: '/walljudge/icon-512.png', width: 512, height: 512, alt: 'WallJudge' }],
+  },
 };
 
 export default function WallJudgePage() {

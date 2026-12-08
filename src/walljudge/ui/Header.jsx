@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { css } from './css.mjs';
+import { Logo } from './Logo.jsx';
 import { Tabs } from './Tabs.jsx';
 
 export function Header({ v }) {
@@ -7,7 +8,7 @@ export function Header({ v }) {
     <header style={css(v.headerStyle)}>
       <div style={css("display: flex; flex-direction: column; gap: 8px; min-width: 0")}>
         <div style={css("display: flex; align-items: center; gap: 8px 16px; flex-wrap: wrap")}>
-          <span style={css("font: 600 20px 'IBM Plex Sans Condensed', 'IBM Plex Sans', sans-serif; color: #22383C")}>WallJudge</span>
+          <Logo style={css(v.logoStyle)} />
           <p style={css("margin: 0; font-size: 12px; color: #555555; letter-spacing: 0.02em")}><Link href="/" style={css("color: #4A6B70")}>johannesvollmer.de</Link> / walljudge</p>
         </div>
         {v.hasTitle && <h1 style={css(v.h1Style)}>{v.h1Text}</h1>}
