@@ -8,7 +8,7 @@ Die App ist eine Portierung des Prototyps aus `docs/walljudge-handoff/` (Auftrag
 - **Kein Login, kein Server.** Alles läuft im Browser; gespeichert wird nur im `localStorage` des Geräts (Schlüssel `walljudge-v1`).
 - **Keine fremden Hosts.** IBM Plex wird mit dem Projekt ausgeliefert (`@fontsource`), es gibt keine CDN-Skripte und keine Analytics.
 - **Wertung als reine Funktionen** in `src/walljudge/core/` – ohne DOM, ohne `window`, ohne Uhr.
-- **PDF ohne Bibliothek** (`core/pdf.mjs`).
+- **QR-Code und PDF ohne Bibliothek** (`core/qr.mjs`, `core/pdf.mjs`).
 
 ## Stand
 
@@ -24,6 +24,7 @@ Version und Umfang stehen im [CHANGELOG](CHANGELOG.md). Jede User Story hat eine
 | 0.6.0 | #7 | Abschluss, Prüfliste, Unterschrift |
 | 0.7.0 | #8 | Jury-Protokoll als PDF |
 | 0.8.0 | #9 | Eigene Boulder je Gerät, Teil-Protokoll |
+| 0.9.0 | #10 | Austausch per QR-Code und Link |
 
 ## Entwickeln
 
@@ -47,6 +48,8 @@ Next.js sendet beim Bauen anonyme Telemetrie an Vercel; mit `NEXT_TELEMETRY_DISA
 | `src/walljudge/core/format.mjs` | Anzeige von Punkten, Zeiten, Namen und Titeln |
 | `src/walljudge/core/model.mjs` | Athlet, leerer Wettbewerb, Speicherformat |
 | `src/walljudge/core/pdf.mjs` | Jury-Protokoll (`pdfBytes`, `pdfName`) |
+| `src/walljudge/core/exchange.mjs` | Kodierung für den Austausch (`pack`, `unpack`, `parseIn`, `applyIn`) |
+| `src/walljudge/core/qr.mjs` | QR-Code (`qrMake`, `qrPath`) |
 | `src/walljudge/store.mjs` | Zustand, Speichern, Uhr |
 | `src/walljudge/view/` | Anzeigewerte und Aktionen je Bereich (aus `renderVals()` des Prototyps) |
 | `src/walljudge/ui/` | React-Komponenten (aus dem Template des Prototyps) |
@@ -69,6 +72,7 @@ Für die Beispiel-PDFs in `docs/walljudge-handoff/reference/pdf-beispiele/` prü
 2. **Eingabe:** Je Boulder Zone- und Top-Versuch nachtragen oder live mitzählen; im Lead Griff, Plus und Top. Die Rangliste rechnet sofort mit.
 3. **Abschluss:** Prüfliste durchgehen, unterschreiben. Danach sind Setup und Eingabe gesperrt.
 4. **Jury-Protokoll:** als PDF senden oder speichern.
+5. **Austausch:** Setup und Ergebnisse per QR-Code oder WhatsApp-Link zwischen Geräten weitergeben. Die Daten stehen im Teil der Adresse hinter `#` und erreichen keinen Server.
 
 ## Hinweise zum Einbau in johannesvollmer.de
 

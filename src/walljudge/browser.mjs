@@ -31,3 +31,11 @@ export async function pdfSend(S, share, env) {
   }
 }
 
+/* Kamera für den QR-Scan öffnen. Fehlt die Unterstützung oder der Zugriff, erklärt ein Text den anderen Weg. */
+export async function scanStart(S, env) {
+  const W = env || window, nav = W.navigator;
+  if (!('BarcodeDetector' in W) || !nav.mediaDevices || !nav.mediaDevices.getUserMedia) return S.upd({ xMsg: 'Dieser Browser kann QR-Codes nicht selbst lesen. Scanne den Code mit der Kamera-App – er enthält einen Link, der die Wertung öffnet und die Daten einliest. Oder füge den Link unten ein.' });
+  let stream;
+  try { stream = await nav.mediaDevices.getUserMedia({ video: { facingMode: 'environment' } }); } catch (e) { return S.upd({ xMsg: 'Kein Zugriff auf die Kamera. Erlaube den Zugriff oder füge den Link unten ein.' }); }
+  S.setState({ scan: { stream: stream, detector: new W.BarcodeDetector({ formats: ['qr_code'] }) } });
+}
