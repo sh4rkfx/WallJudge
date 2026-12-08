@@ -23,6 +23,7 @@ Version und Umfang stehen im [CHANGELOG](CHANGELOG.md). Jede User Story hat eine
 | 0.5.0 | #6 | Lead: Nachtragen und Live-Protokoll |
 | 0.6.0 | #7 | Abschluss, Prüfliste, Unterschrift |
 | 0.7.0 | #8 | Jury-Protokoll als PDF |
+| 0.8.0 | #9 | Eigene Boulder je Gerät, Teil-Protokoll |
 
 ## Entwickeln
 
