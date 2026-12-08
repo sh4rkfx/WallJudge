@@ -1,6 +1,7 @@
 /* Abschluss: Prüfliste, Unterschrift, gesperrter Zustand, neue Fassung. */
 import { isMine, mineList } from '../core/scoring.mjs';
 import { nmb, dDate, dTime, sigD } from '../core/format.mjs';
+import { pdfSend } from '../browser.mjs';
 import { mono } from './context.mjs';
 
 export function closeView(c) {
@@ -64,6 +65,8 @@ export function closeView(c) {
     signedName: signed ? s.signed.name : '', signedAt: signed ? dDate(s.signed.at) + ', ' + dTime(s.signed.at) + ' Uhr' : '',
     signedPath: signed ? sigD(s.signed.sig) : '', sigAria: signed ? 'Unterschrift von ' + s.signed.name : '',
     reopen: () => { const s2 = S.st(); S.upd({ amend: (s2.amend || []).concat(s2.signed ? [{ name: s2.signed.name, at: s2.signed.at }] : []), signed: null, sig: [], pdfMsg: '', tab: 'eingabe' }); },
+    pdfShare: () => pdfSend(S, true), pdfSave: () => pdfSend(S, false),
+    pdfMsg: s.pdfMsg || '', hasPdfMsg: !!s.pdfMsg,
     closeBackLabel: isSplit ? 'Zurück zur Wertung' : 'Zurück zur Eingabe',
     closeHint: (isB && mineList(s).length < s.nB) || s.imported ? 'Danach unterschreibst du und übergibst deine Ergebnisse an den Auswerter.' : 'Danach unterschreibst du und kannst das Jury-Protokoll senden.',
     handoverFirst: (isB && mineList(s).length < s.nB) || !!s.imported,
