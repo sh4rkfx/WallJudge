@@ -10,6 +10,9 @@ import { Tabs } from './Tabs.jsx';
 import { Setup } from './Setup.jsx';
 import { Entry } from './Entry.jsx';
 import { Ranking } from './Ranking.jsx';
+import { LockSetup } from './LockSetup.jsx';
+import { Closing } from './Closing.jsx';
+import { LockEntry } from './LockEntry.jsx';
 
 let shared = null;
 const clientStore = () => shared || (shared = new Store({ storage: window.localStorage }));
@@ -43,8 +46,11 @@ function Loaded({ store, layout }) {
               </>
             )}
             {v.showSetup && <Setup v={v} />}
+            {v.showLockSetup && <LockSetup v={v} />}
+            {v.closing && <Closing v={v} />}
             {v.showMain && (
               <div style={css(v.mainStyle)}>
+                {v.showLockE && <LockEntry v={v} />}
                 {v.showE && <Entry v={v} />}
                 <div style={css(v.rightStyle)}>
                   {v.showR && <Ranking v={v} />}
