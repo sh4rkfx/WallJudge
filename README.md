@@ -27,6 +27,7 @@ Version und Umfang stehen im [CHANGELOG](CHANGELOG.md). Jede User Story hat eine
 | 0.9.0 | #10 | Austausch per QR-Code und Link |
 | 0.10.0 | #11 | Layouts für Handy, Tablet und Desktop |
 | 0.11.0 | #12 | Logo, Metadaten, Weiterleitung von `/wertung` |
+| 0.12.0 | #13 | Tastaturbedienung und Screenreader |
 
 ## Entwickeln
 

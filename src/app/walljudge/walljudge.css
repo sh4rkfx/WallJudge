@@ -45,3 +45,12 @@
   border: 0;
 }
 
+/* Sichtbarer Tastaturfokus: durchgezogene Linie in Petrol mit Abstand.
+   Der Auswahlring der Zellen ist dagegen ein terrakottafarbener Schatten direkt am Element. */
+.wj-root :focus-visible {
+  outline: 3px solid var(--wj-teal);
+  outline-offset: 3px;
+}
+.wj-root [role='dialog'] :focus-visible {
+  outline-color: #ffffff;
+}
