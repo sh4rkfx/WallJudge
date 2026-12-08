@@ -20,6 +20,7 @@ Version und Umfang stehen im [CHANGELOG](CHANGELOG.md). Jede User Story hat eine
 | 0.3.0 | #4 | Boulder nachtragen, Rangliste |
 | 0.4.0 | #5 | Boulder live mit Zeit je Boulder |
 | 0.5.0 | #6 | Lead: Nachtragen und Live-Protokoll |
+| 0.6.0 | #7 | Abschluss, Prüfliste, Unterschrift |
 
 ## Entwickeln
 
@@ -60,6 +61,7 @@ Jeder Testname beginnt mit der Kennung des Akzeptanzkriteriums, zum Beispiel `[S
 
 1. **Setup:** Wettbewerb anlegen (Titel, Disziplin, Runde, Athletinnen und Athleten) oder das Setup vom Jurypräsidenten übernehmen.
 2. **Eingabe:** Je Boulder Zone- und Top-Versuch nachtragen oder live mitzählen; im Lead Griff, Plus und Top. Die Rangliste rechnet sofort mit.
+3. **Abschluss:** Prüfliste durchgehen, unterschreiben. Danach sind Setup und Eingabe gesperrt.
 
 ## Hinweise zum Einbau in johannesvollmer.de
 

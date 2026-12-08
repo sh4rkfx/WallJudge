@@ -6,6 +6,7 @@ import { entry } from './entry.mjs';
 import { ranking } from './ranking.mjs';
 import { boulderLive } from './boulder-live.mjs';
 import { leadPanel } from './lead.mjs';
+import { closeView } from './close.mjs';
 
 export function buildView(S, layout) {
   const c = context(S, layout);
@@ -13,5 +14,6 @@ export function buildView(S, layout) {
   Object.assign(v, ranking(c), entry(c));
   if (v.pIsB && !v.pNa) Object.assign(v, boulderLive(c));
   if (v.pIsL) Object.assign(v, leadPanel(c));
+  Object.assign(v, closeView(c));
   return v;
 }

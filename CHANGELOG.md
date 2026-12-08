@@ -2,6 +2,17 @@
 
 Alle Änderungen an WallJudge. Jede User Story hat eine eigene Version ([Semantic Versioning](https://semver.org/lang/de/)): neue Funktion = Minor, Korrektur = Patch.
 
+## [0.6.0] – 2026-12-08
+
+Story 6 (#7): Abschluss und Unterschrift
+
+### Hinzugefügt
+
+- „Eingabe abschließen“ mit Prüfliste in drei Stufen; „Boulder 1 nicht versucht“ bietet „Als DNS markieren“ an.
+- Feld „Schiedsrichter“ mit Name und Unterschrift (Finger, Stift oder Maus).
+- Nach der Unterschrift sind Setup und Eingabe gesperrt.
+- „Eingabe wieder öffnen“ führt zu einer neuen Fassung mit Änderungsvermerk.
+
 ## [0.5.0] – 2026-12-08
 
 Story 5 (#6): Lead
