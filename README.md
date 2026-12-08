@@ -29,6 +29,7 @@ Version und Umfang stehen im [CHANGELOG](CHANGELOG.md). Jede User Story hat eine
 | 0.10.0 | #11 | Layouts für Handy, Tablet und Desktop |
 | 0.11.0 | #12 | Logo, Metadaten, Weiterleitung von `/wertung` |
 | 0.12.0 | #13 | Tastaturbedienung und Screenreader |
+| 0.13.0 | – | Statischer Export für den Einbau in johannesvollmer.de |
 
 ## Entwickeln
 
@@ -83,4 +84,6 @@ Die Bildschirmfotos für den Abgleich mit `docs/walljudge-handoff/reference/scre
 
 - Dieses Projekt ist eigenständig. `src/game/engine.mjs` mit `score` gibt es hier nicht; die Boulder-Punkte berechnet `sB` in `core/scoring.mjs`. Beim Einbau in die Website ist zu prüfen, ob `score` dieselben Ergebnisse liefert (Soll: `golden.json → boulderPoints`).
 - Der Link „johannesvollmer.de“ in der Kopfzeile zeigt auf `/`.
-- `/wertung` leitet über `redirects()` in `next.config.mjs` um. Bei einem statischen Export (`output: 'export'`) muss der Webserver die Weiterleitung übernehmen.
+- **Export:** `npm run build:embed` baut die Seite als statischen Export nach `out/`. Die Website klont einen Versions-Tag dieses Repos, ruft das Skript auf und kopiert `out/walljudge/` nach `/walljudge/` und `out/_next/` nach `/walljudge/_next/`. `NOINDEX=1 npm run build:embed` setzt „noindex, nofollow“.
+- **Neue Version übernehmen:** hier einen Tag setzen (z. B. `v0.13.0`) und ihn in der Website eintragen.
+- `/wertung` leitet nur in der eigenständigen App um (`redirects()` in `next.config.mjs`). Der statische Export kennt keine Weiterleitungen; auf der Website müsste sie der Webserver übernehmen.
