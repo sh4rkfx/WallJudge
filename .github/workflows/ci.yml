@@ -1,0 +1,59 @@
+name: CI
+
+# Prüft jeden Pull Request und jeden Push auf main: Lint, Tests, Produktions-Build, Browser-Tests.
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  pruefen:
+    name: Lint, Tests, Build
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      CI: "true"
+      NEXT_TELEMETRY_DISABLED: "1"
+    steps:
+      - uses: actions/checkout@v4
+
+      # Vor Story 1 gibt es noch kein Projekt: Dann ist nichts zu prüfen.
+      - name: Node.js einrichten
+        if: hashFiles('package.json') != ''
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Abhängigkeiten installieren
+        if: hashFiles('package.json') != ''
+        run: npm ci
+
+      - name: Lint
+        if: hashFiles('package.json') != ''
+        run: npm run lint
+
+      - name: Unit- und Oberflächentests
+        if: hashFiles('package.json') != ''
+        run: npm test
+
+      # Solange es keine Browser-Tests gibt (Story 1), wird nur gebaut.
+      - name: Produktions-Build
+        if: hashFiles('package.json') != '' && hashFiles('tests/e2e/**') == ''
+        run: npm run build
+
+      - name: Browser für Playwright installieren
+        if: hashFiles('tests/e2e/**') != ''
+        run: npx playwright install --with-deps chromium
+
+      # Baut den Produktions-Build und prüft die Seite im Browser.
+      - name: Browser-Tests gegen den Produktions-Build
+        if: hashFiles('tests/e2e/**') != ''
+        run: npm run test:e2e
