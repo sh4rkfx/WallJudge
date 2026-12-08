@@ -11,6 +11,8 @@ import { App } from '../../walljudge/ui/App.jsx';
 export const metadata = {
   title: 'WallJudge',
   description: 'Boulder und Lead live werten – nach den Regeln von World Climbing 2026.',
+  /* Nur im Export für die Testumgebung der Website (npm run build:embed mit NOINDEX=1). */
+  ...(process.env.NOINDEX === '1' ? { robots: { index: false, follow: false } } : {}),
   icons: {
     icon: [
       { url: '/walljudge/icon.svg', type: 'image/svg+xml' },

@@ -2,6 +2,20 @@
 
 Alle Änderungen an WallJudge. Jede User Story hat eine eigene Version ([Semantic Versioning](https://semver.org/lang/de/)): neue Funktion = Minor, Korrektur = Patch.
 
+## [0.13.0] – 2026-12-08
+
+Einbau in johannesvollmer.de
+
+### Hinzugefügt
+
+- `npm run build:embed`: statischer Export für die Website. Die Seite liegt in `out/walljudge/`, alle Assets unter `/walljudge/_next/`.
+- Mit `NOINDEX=1` trägt der Export „noindex, nofollow“ (Testumgebung der Website).
+- Die CI baut den Export bei jedem Pull Request.
+
+### Geändert
+
+- Der Link „johannesvollmer.de“ in der Kopfzeile lädt die Seite neu, statt innerhalb der App zu wechseln.
+
 ## [0.12.0] – 2026-12-08
 
 Story 12 (#13): Tastatur und Screenreader
