@@ -7,6 +7,8 @@ import { css } from './css.mjs';
 import { Header } from './Header.jsx';
 import { Tabs } from './Tabs.jsx';
 import { Setup } from './Setup.jsx';
+import { Entry } from './Entry.jsx';
+import { Ranking } from './Ranking.jsx';
 
 let shared = null;
 const clientStore = () => shared || (shared = new Store({ storage: window.localStorage }));
@@ -36,8 +38,17 @@ function Loaded({ store, layout }) {
               </>
             )}
             {v.showSetup && <Setup v={v} />}
+            {v.showMain && (
+              <div style={css(v.mainStyle)}>
+                {v.showE && <Entry v={v} />}
+                <div style={css(v.rightStyle)}>
+                  {v.showR && <Ranking v={v} />}
+                </div>
+              </div>
+            )} 
           </div>
         )}
+        <p aria-live="polite" className="wj-sr">{v.announce}</p>
       </div>
     </div>
   );

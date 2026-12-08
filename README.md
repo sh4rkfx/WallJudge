@@ -16,6 +16,7 @@ Version und Umfang stehen im [CHANGELOG](CHANGELOG.md). Jede User Story hat eine
 |---|---|---|
 | 0.1.0 | #2 | Wertung als reine Funktionen (Boulder, Lead, Ranglisten, Namen, Titel) |
 | 0.2.0 | #3 | Seite `/walljudge`, Setup, automatisches Speichern |
+| 0.3.0 | #4 | Boulder nachtragen, Rangliste |
 
 ## Entwickeln
 
@@ -55,6 +56,7 @@ Jeder Testname beginnt mit der Kennung des Akzeptanzkriteriums, zum Beispiel `[S
 ## Bedienung in Kürze
 
 1. **Setup:** Wettbewerb anlegen (Titel, Disziplin, Runde, Athletinnen und Athleten) oder das Setup vom Jurypräsidenten übernehmen.
+2. **Eingabe:** Je Boulder Zone- und Top-Versuch nachtragen oder live mitzählen; im Lead Griff, Plus und Top. Die Rangliste rechnet sofort mit.
 
 ## Hinweise zum Einbau in johannesvollmer.de
 
