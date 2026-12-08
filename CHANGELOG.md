@@ -2,6 +2,18 @@
 
 Alle Änderungen an WallJudge. Jede User Story hat eine eigene Version ([Semantic Versioning](https://semver.org/lang/de/)): neue Funktion = Minor, Korrektur = Patch.
 
+## [0.2.0] – 2026-12-08
+
+Story 2 (#3): Setup unter /walljudge
+
+### Hinzugefügt
+
+- Seite `/walljudge` ohne Anmeldung; IBM Plex lokal ausgeliefert.
+- Startkarte „Wie fängst du an?“, Setup mit Titel, Disziplin, Altersklasse, Geschlecht, Runde, Boulder- oder Griffzahl, Zeiten und Athletenliste.
+- Meldung bei doppelten Startnummern.
+- Automatisches Speichern unter `walljudge-v1`, Wiederherstellen beim Laden, „Neuen Wettbewerb beginnen“ mit Rückfrage.
+- Browser-Tests mit Playwright gegen den Produktions-Build.
+
 ## [0.1.0] – 2026-12-08
 
 Story 1 (#2): Wertung als reine Funktionen

@@ -1,3 +1,4 @@
+import Link from 'next/link';
 
 export const metadata = { title: 'WallJudge' };
 
@@ -5,7 +6,7 @@ export const metadata = { title: 'WallJudge' };
 export default function Home() {
   return (
     <main style={{ padding: 24, fontFamily: 'system-ui, sans-serif' }}>
-      <p>WallJudge – Wertung für Boulder und Lead</p>
+      <p><Link href="/walljudge">WallJudge – Wertung für Boulder und Lead</Link></p>
     </main>
   );
 }
