@@ -2,6 +2,16 @@
 
 Alle Änderungen an WallJudge. Jede User Story hat eine eigene Version ([Semantic Versioning](https://semver.org/lang/de/)): neue Funktion = Minor, Korrektur = Patch.
 
+## [0.8.0] – 2026-12-08
+
+Story 8 (#9): Eigene Boulder je Gerät
+
+### Hinzugefügt
+
+- Auswahl „Welche Boulder wertest du auf diesem Gerät?“ in der Eingabe, einschließlich „Keinen – nur auswerten“.
+- Hinweis „Noch offen: …“ in der Rangliste, solange Boulder fehlen.
+- Teil-Protokoll: nur die eigenen Boulder, ohne Platz und Gesamt.
+
 ## [0.7.0] – 2026-12-08
 
 Story 7 (#8): Jury-Protokoll als PDF

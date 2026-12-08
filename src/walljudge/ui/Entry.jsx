@@ -1,5 +1,6 @@
 import { Fragment } from 'react';
 import { css } from './css.mjs';
+import { MinePicker } from './MinePicker.jsx';
 import { Panel } from './Panel.jsx';
 
 export function Entry({ v }) {
@@ -13,6 +14,7 @@ export function Entry({ v }) {
             </>
           )}
         </div>
+        {v.showMinePick && <MinePicker v={v} />}
         {v.noAth && (
           <>
             <div style={css("display: flex; flex-direction: column; gap: 8px; padding: 24px 16px; border: 1px dashed #7D8C99; border-radius: 4px; background: #F5F7FA")}>
