@@ -1,0 +1,1682 @@
+{
+ "hinweis": "Punkte sind in Zehnteln gespeichert: 250 = 25,0 Punkte. Lead-Schlüssel: 2 × Griff + 1 für Plus; Top = 2 × Griffzahl + 2.",
+ "boulderPoints": [
+  {
+   "zoneAttempt": 0,
+   "topAttempt": 0,
+   "tenths": 0,
+   "status": "none",
+   "text": "0,0"
+  },
+  {
+   "zoneAttempt": 0,
+   "topAttempt": 1,
+   "tenths": 250,
+   "status": "top",
+   "text": "25,0"
+  },
+  {
+   "zoneAttempt": 0,
+   "topAttempt": 2,
+   "tenths": 249,
+   "status": "top",
+   "text": "24,9"
+  },
+  {
+   "zoneAttempt": 0,
+   "topAttempt": 3,
+   "tenths": 248,
+   "status": "top",
+   "text": "24,8"
+  },
+  {
+   "zoneAttempt": 0,
+   "topAttempt": 4,
+   "tenths": 247,
+   "status": "top",
+   "text": "24,7"
+  },
+  {
+   "zoneAttempt": 0,
+   "topAttempt": 5,
+   "tenths": 246,
+   "status": "top",
+   "text": "24,6"
+  },
+  {
+   "zoneAttempt": 0,
+   "topAttempt": 6,
+   "tenths": 245,
+   "status": "top",
+   "text": "24,5"
+  },
+  {
+   "zoneAttempt": 1,
+   "topAttempt": 0,
+   "tenths": 100,
+   "status": "zone",
+   "text": "10,0"
+  },
+  {
+   "zoneAttempt": 1,
+   "topAttempt": 1,
+   "tenths": 250,
+   "status": "top",
+   "text": "25,0"
+  },
+  {
+   "zoneAttempt": 1,
+   "topAttempt": 2,
+   "tenths": 249,
+   "status": "top",
+   "text": "24,9"
+  },
+  {
+   "zoneAttempt": 1,
+   "topAttempt": 3,
+   "tenths": 248,
+   "status": "top",
+   "text": "24,8"
+  },
+  {
+   "zoneAttempt": 1,
+   "topAttempt": 4,
+   "tenths": 247,
+   "status": "top",
+   "text": "24,7"
+  },
+  {
+   "zoneAttempt": 1,
+   "topAttempt": 5,
+   "tenths": 246,
+   "status": "top",
+   "text": "24,6"
+  },
+  {
+   "zoneAttempt": 1,
+   "topAttempt": 6,
+   "tenths": 245,
+   "status": "top",
+   "text": "24,5"
+  },
+  {
+   "zoneAttempt": 2,
+   "topAttempt": 0,
+   "tenths": 99,
+   "status": "zone",
+   "text": "9,9"
+  },
+  {
+   "zoneAttempt": 2,
+   "topAttempt": 1,
+   "tenths": 0,
+   "status": "invalid",
+   "text": "0,0"
+  },
+  {
+   "zoneAttempt": 2,
+   "topAttempt": 2,
+   "tenths": 249,
+   "status": "top",
+   "text": "24,9"
+  },
+  {
+   "zoneAttempt": 2,
+   "topAttempt": 3,
+   "tenths": 248,
+   "status": "top",
+   "text": "24,8"
+  },
+  {
+   "zoneAttempt": 2,
+   "topAttempt": 4,
+   "tenths": 247,
+   "status": "top",
+   "text": "24,7"
+  },
+  {
+   "zoneAttempt": 2,
+   "topAttempt": 5,
+   "tenths": 246,
+   "status": "top",
+   "text": "24,6"
+  },
+  {
+   "zoneAttempt": 2,
+   "topAttempt": 6,
+   "tenths": 245,
+   "status": "top",
+   "text": "24,5"
+  },
+  {
+   "zoneAttempt": 3,
+   "topAttempt": 0,
+   "tenths": 98,
+   "status": "zone",
+   "text": "9,8"
+  },
+  {
+   "zoneAttempt": 3,
+   "topAttempt": 1,
+   "tenths": 0,
+   "status": "invalid",
+   "text": "0,0"
+  },
+  {
+   "zoneAttempt": 3,
+   "topAttempt": 2,
+   "tenths": 0,
+   "status": "invalid",
+   "text": "0,0"
+  },
+  {
+   "zoneAttempt": 3,
+   "topAttempt": 3,
+   "tenths": 248,
+   "status": "top",
+   "text": "24,8"
+  },
+  {
+   "zoneAttempt": 3,
+   "topAttempt": 4,
+   "tenths": 247,
+   "status": "top",
+   "text": "24,7"
+  },
+  {
+   "zoneAttempt": 3,
+   "topAttempt": 5,
+   "tenths": 246,
+   "status": "top",
+   "text": "24,6"
+  },
+  {
+   "zoneAttempt": 3,
+   "topAttempt": 6,
+   "tenths": 245,
+   "status": "top",
+   "text": "24,5"
+  },
+  {
+   "zoneAttempt": 4,
+   "topAttempt": 0,
+   "tenths": 97,
+   "status": "zone",
+   "text": "9,7"
+  },
+  {
+   "zoneAttempt": 4,
+   "topAttempt": 1,
+   "tenths": 0,
+   "status": "invalid",
+   "text": "0,0"
+  },
+  {
+   "zoneAttempt": 4,
+   "topAttempt": 2,
+   "tenths": 0,
+   "status": "invalid",
+   "text": "0,0"
+  },
+  {
+   "zoneAttempt": 4,
+   "topAttempt": 3,
+   "tenths": 0,
+   "status": "invalid",
+   "text": "0,0"
+  },
+  {
+   "zoneAttempt": 4,
+   "topAttempt": 4,
+   "tenths": 247,
+   "status": "top",
+   "text": "24,7"
+  },
+  {
+   "zoneAttempt": 4,
+   "topAttempt": 5,
+   "tenths": 246,
+   "status": "top",
+   "text": "24,6"
+  },
+  {
+   "zoneAttempt": 4,
+   "topAttempt": 6,
+   "tenths": 245,
+   "status": "top",
+   "text": "24,5"
+  },
+  {
+   "zoneAttempt": 5,
+   "topAttempt": 0,
+   "tenths": 96,
+   "status": "zone",
+   "text": "9,6"
+  },
+  {
+   "zoneAttempt": 5,
+   "topAttempt": 1,
+   "tenths": 0,
+   "status": "invalid",
+   "text": "0,0"
+  },
+  {
+   "zoneAttempt": 5,
+   "topAttempt": 2,
+   "tenths": 0,
+   "status": "invalid",
+   "text": "0,0"
+  },
+  {
+   "zoneAttempt": 5,
+   "topAttempt": 3,
+   "tenths": 0,
+   "status": "invalid",
+   "text": "0,0"
+  },
+  {
+   "zoneAttempt": 5,
+   "topAttempt": 4,
+   "tenths": 0,
+   "status": "invalid",
+   "text": "0,0"
+  },
+  {
+   "zoneAttempt": 5,
+   "topAttempt": 5,
+   "tenths": 246,
+   "status": "top",
+   "text": "24,6"
+  },
+  {
+   "zoneAttempt": 5,
+   "topAttempt": 6,
+   "tenths": 245,
+   "status": "top",
+   "text": "24,5"
+  },
+  {
+   "zoneAttempt": 6,
+   "topAttempt": 0,
+   "tenths": 95,
+   "status": "zone",
+   "text": "9,5"
+  },
+  {
+   "zoneAttempt": 6,
+   "topAttempt": 1,
+   "tenths": 0,
+   "status": "invalid",
+   "text": "0,0"
+  },
+  {
+   "zoneAttempt": 6,
+   "topAttempt": 2,
+   "tenths": 0,
+   "status": "invalid",
+   "text": "0,0"
+  },
+  {
+   "zoneAttempt": 6,
+   "topAttempt": 3,
+   "tenths": 0,
+   "status": "invalid",
+   "text": "0,0"
+  },
+  {
+   "zoneAttempt": 6,
+   "topAttempt": 4,
+   "tenths": 0,
+   "status": "invalid",
+   "text": "0,0"
+  },
+  {
+   "zoneAttempt": 6,
+   "topAttempt": 5,
+   "tenths": 0,
+   "status": "invalid",
+   "text": "0,0"
+  },
+  {
+   "zoneAttempt": 6,
+   "topAttempt": 6,
+   "tenths": 245,
+   "status": "top",
+   "text": "24,5"
+  }
+ ],
+ "displayNames": [
+  {
+   "input": "Anna Moser",
+   "expected": "MOSER Anna"
+  },
+  {
+   "input": "Lena Mailänder-Doppelhofer",
+   "expected": "MAILÄNDER-DOPPELHOFER Lena"
+  },
+  {
+   "input": "Jan van der Berg",
+   "expected": "VAN DER BERG Jan"
+  },
+  {
+   "input": "Maria von Trapp",
+   "expected": "VON TRAPP Maria"
+  },
+  {
+   "input": "García López, María",
+   "expected": "GARCÍA LÓPEZ María"
+  },
+  {
+   "input": "Cher",
+   "expected": "Cher"
+  },
+  {
+   "input": "  Ben   Leitner ",
+   "expected": "LEITNER Ben"
+  },
+  {
+   "input": "Ludwig van Beethoven",
+   "expected": "VAN BEETHOVEN Ludwig"
+  },
+  {
+   "input": "Anne-Marie de la Cruz",
+   "expected": "DE LA CRUZ Anne-Marie"
+  },
+  {
+   "input": "",
+   "index": 2,
+   "expected": "Athlet 3"
+  }
+ ],
+ "titles": [
+  {
+   "input": {
+    "title": "West Cup",
+    "discipline": "boulder",
+    "age": "AK",
+    "sex": "weiblich"
+   },
+   "expected": "West Cup Boulder • AK weiblich"
+  },
+  {
+   "input": {
+    "title": "",
+    "discipline": "lead",
+    "age": "",
+    "sex": ""
+   },
+   "expected": "Lead"
+  },
+  {
+   "input": {
+    "title": "Stadtmeisterschaft ",
+    "discipline": "lead",
+    "age": "U15",
+    "sex": ""
+   },
+   "expected": "Stadtmeisterschaft Lead • U15"
+  },
+  {
+   "input": {
+    "title": "",
+    "discipline": "boulder",
+    "age": "",
+    "sex": "männlich"
+   },
+   "expected": "Boulder • männlich"
+  }
+ ],
+ "clock": [
+  {
+   "ms": 0,
+   "expected": "0:00"
+  },
+  {
+   "ms": 999,
+   "expected": "0:00"
+  },
+  {
+   "ms": 1000,
+   "expected": "0:01"
+  },
+  {
+   "ms": 59999,
+   "expected": "0:59"
+  },
+  {
+   "ms": 60000,
+   "expected": "1:00"
+  },
+  {
+   "ms": 240000,
+   "expected": "4:00"
+  },
+  {
+   "ms": 300000,
+   "expected": "5:00"
+  },
+  {
+   "ms": 360000,
+   "expected": "6:00"
+  },
+  {
+   "ms": 905000,
+   "expected": "15:05"
+  }
+ ],
+ "rankings": [
+  {
+   "label": "Boulder Halbfinale mit Gleichstand und DNS",
+   "input": {
+    "discipline": "boulder",
+    "round": "halb",
+    "numBoulders": 4,
+    "numHolds": 40,
+    "athletes": [
+     {
+      "id": 1,
+      "name": "Anna Moser",
+      "bib": "12",
+      "prev": 0,
+      "dns": false,
+      "time": 0,
+      "boulder": [
+       {
+        "zone": 1,
+        "top": 1,
+        "noAttempt": false
+       },
+       {
+        "zone": 2,
+        "top": 3,
+        "noAttempt": false
+       },
+       {
+        "zone": 1,
+        "top": 0,
+        "noAttempt": false
+       },
+       {
+        "zone": 3,
+        "top": 0,
+        "noAttempt": false
+       }
+      ],
+      "hold": 0,
+      "plus": false,
+      "top": false
+     },
+     {
+      "id": 2,
+      "name": "Ben Leitner",
+      "bib": "7",
+      "prev": 0,
+      "dns": false,
+      "time": 0,
+      "boulder": [
+       {
+        "zone": 1,
+        "top": 2,
+        "noAttempt": false
+       },
+       {
+        "zone": 1,
+        "top": 2,
+        "noAttempt": false
+       },
+       {
+        "zone": 2,
+        "top": 0,
+        "noAttempt": false
+       },
+       {
+        "zone": 1,
+        "top": 0,
+        "noAttempt": false
+       }
+      ],
+      "hold": 0,
+      "plus": false,
+      "top": false
+     },
+     {
+      "id": 3,
+      "name": "Clara Wimmer",
+      "bib": "23",
+      "prev": 0,
+      "dns": false,
+      "time": 0,
+      "boulder": [
+       {
+        "zone": 1,
+        "top": 1,
+        "noAttempt": false
+       },
+       {
+        "zone": 1,
+        "top": 0,
+        "noAttempt": false
+       },
+       {
+        "zone": 2,
+        "top": 3,
+        "noAttempt": false
+       },
+       {
+        "zone": 2,
+        "top": 0,
+        "noAttempt": false
+       }
+      ],
+      "hold": 0,
+      "plus": false,
+      "top": false
+     },
+     {
+      "id": 4,
+      "name": "Dora Brandl",
+      "bib": "4",
+      "prev": 0,
+      "dns": true,
+      "time": 0,
+      "boulder": [
+       {
+        "zone": 0,
+        "top": 0,
+        "noAttempt": false
+       },
+       {
+        "zone": 0,
+        "top": 0,
+        "noAttempt": false
+       },
+       {
+        "zone": 0,
+        "top": 0,
+        "noAttempt": false
+       },
+       {
+        "zone": 0,
+        "top": 0,
+        "noAttempt": false
+       }
+      ],
+      "hold": 0,
+      "plus": false,
+      "top": false
+     }
+    ]
+   },
+   "expected": [
+    {
+     "id": 2,
+     "displayName": "LEITNER Ben",
+     "place": 1,
+     "shared": false,
+     "dns": false,
+     "key": 697,
+     "label": "69,7",
+     "topAttempts": 4,
+     "zoneAttempts": 5,
+     "previousRoundPlace": 0
+    },
+    {
+     "id": 3,
+     "displayName": "WIMMER Clara",
+     "place": 2,
+     "shared": false,
+     "dns": false,
+     "key": 697,
+     "label": "69,7",
+     "topAttempts": 4,
+     "zoneAttempts": 6,
+     "previousRoundPlace": 0
+    },
+    {
+     "id": 1,
+     "displayName": "MOSER Anna",
+     "place": 3,
+     "shared": false,
+     "dns": false,
+     "key": 696,
+     "label": "69,6",
+     "topAttempts": 4,
+     "zoneAttempts": 7,
+     "previousRoundPlace": 0
+    },
+    {
+     "id": 4,
+     "displayName": "BRANDL Dora",
+     "place": null,
+     "shared": false,
+     "dns": true,
+     "key": 0,
+     "label": "0,0",
+     "topAttempts": 0,
+     "zoneAttempts": 0,
+     "previousRoundPlace": 0
+    }
+   ]
+  },
+  {
+   "label": "Boulder Qualifikation: Countback zählt nicht",
+   "input": {
+    "discipline": "boulder",
+    "round": "quali",
+    "numBoulders": 4,
+    "numHolds": 40,
+    "athletes": [
+     {
+      "id": 1,
+      "name": "Anna Moser",
+      "bib": "12",
+      "prev": 0,
+      "dns": false,
+      "time": 0,
+      "boulder": [
+       {
+        "zone": 1,
+        "top": 1,
+        "noAttempt": false
+       },
+       {
+        "zone": 2,
+        "top": 3,
+        "noAttempt": false
+       },
+       {
+        "zone": 1,
+        "top": 0,
+        "noAttempt": false
+       },
+       {
+        "zone": 3,
+        "top": 0,
+        "noAttempt": false
+       }
+      ],
+      "hold": 0,
+      "plus": false,
+      "top": false
+     },
+     {
+      "id": 2,
+      "name": "Ben Leitner",
+      "bib": "7",
+      "prev": 0,
+      "dns": false,
+      "time": 0,
+      "boulder": [
+       {
+        "zone": 1,
+        "top": 2,
+        "noAttempt": false
+       },
+       {
+        "zone": 1,
+        "top": 2,
+        "noAttempt": false
+       },
+       {
+        "zone": 2,
+        "top": 0,
+        "noAttempt": false
+       },
+       {
+        "zone": 1,
+        "top": 0,
+        "noAttempt": false
+       }
+      ],
+      "hold": 0,
+      "plus": false,
+      "top": false
+     },
+     {
+      "id": 3,
+      "name": "Clara Wimmer",
+      "bib": "23",
+      "prev": 0,
+      "dns": false,
+      "time": 0,
+      "boulder": [
+       {
+        "zone": 1,
+        "top": 1,
+        "noAttempt": false
+       },
+       {
+        "zone": 1,
+        "top": 0,
+        "noAttempt": false
+       },
+       {
+        "zone": 2,
+        "top": 3,
+        "noAttempt": false
+       },
+       {
+        "zone": 2,
+        "top": 0,
+        "noAttempt": false
+       }
+      ],
+      "hold": 0,
+      "plus": false,
+      "top": false
+     },
+     {
+      "id": 4,
+      "name": "Dora Brandl",
+      "bib": "4",
+      "prev": 0,
+      "dns": true,
+      "time": 0,
+      "boulder": [
+       {
+        "zone": 0,
+        "top": 0,
+        "noAttempt": false
+       },
+       {
+        "zone": 0,
+        "top": 0,
+        "noAttempt": false
+       },
+       {
+        "zone": 0,
+        "top": 0,
+        "noAttempt": false
+       },
+       {
+        "zone": 0,
+        "top": 0,
+        "noAttempt": false
+       }
+      ],
+      "hold": 0,
+      "plus": false,
+      "top": false
+     }
+    ]
+   },
+   "expected": [
+    {
+     "id": 2,
+     "displayName": "LEITNER Ben",
+     "place": 1,
+     "shared": false,
+     "dns": false,
+     "key": 697,
+     "label": "69,7",
+     "topAttempts": 4,
+     "zoneAttempts": 5,
+     "previousRoundPlace": 0
+    },
+    {
+     "id": 3,
+     "displayName": "WIMMER Clara",
+     "place": 2,
+     "shared": false,
+     "dns": false,
+     "key": 697,
+     "label": "69,7",
+     "topAttempts": 4,
+     "zoneAttempts": 6,
+     "previousRoundPlace": 0
+    },
+    {
+     "id": 1,
+     "displayName": "MOSER Anna",
+     "place": 3,
+     "shared": false,
+     "dns": false,
+     "key": 696,
+     "label": "69,6",
+     "topAttempts": 4,
+     "zoneAttempts": 7,
+     "previousRoundPlace": 0
+    },
+    {
+     "id": 4,
+     "displayName": "BRANDL Dora",
+     "place": null,
+     "shared": false,
+     "dns": true,
+     "key": 0,
+     "label": "0,0",
+     "topAttempts": 0,
+     "zoneAttempts": 0,
+     "previousRoundPlace": 0
+    }
+   ]
+  },
+  {
+   "label": "Boulder mit 5 Bouldern",
+   "input": {
+    "discipline": "boulder",
+    "round": "halb",
+    "numBoulders": 5,
+    "numHolds": 40,
+    "athletes": [
+     {
+      "id": 1,
+      "name": "Anna Moser",
+      "bib": "12",
+      "prev": 0,
+      "dns": false,
+      "time": 0,
+      "boulder": [
+       {
+        "zone": 1,
+        "top": 1,
+        "noAttempt": false
+       },
+       {
+        "zone": 2,
+        "top": 3,
+        "noAttempt": false
+       },
+       {
+        "zone": 1,
+        "top": 0,
+        "noAttempt": false
+       },
+       {
+        "zone": 3,
+        "top": 0,
+        "noAttempt": false
+       },
+       {
+        "zone": 0,
+        "top": 0,
+        "noAttempt": false
+       }
+      ],
+      "hold": 0,
+      "plus": false,
+      "top": false
+     },
+     {
+      "id": 2,
+      "name": "Ben Leitner",
+      "bib": "7",
+      "prev": 0,
+      "dns": false,
+      "time": 0,
+      "boulder": [
+       {
+        "zone": 1,
+        "top": 2,
+        "noAttempt": false
+       },
+       {
+        "zone": 1,
+        "top": 2,
+        "noAttempt": false
+       },
+       {
+        "zone": 2,
+        "top": 0,
+        "noAttempt": false
+       },
+       {
+        "zone": 1,
+        "top": 0,
+        "noAttempt": false
+       },
+       {
+        "zone": 0,
+        "top": 0,
+        "noAttempt": false
+       }
+      ],
+      "hold": 0,
+      "plus": false,
+      "top": false
+     },
+     {
+      "id": 3,
+      "name": "Clara Wimmer",
+      "bib": "23",
+      "prev": 0,
+      "dns": false,
+      "time": 0,
+      "boulder": [
+       {
+        "zone": 1,
+        "top": 1,
+        "noAttempt": false
+       },
+       {
+        "zone": 1,
+        "top": 0,
+        "noAttempt": false
+       },
+       {
+        "zone": 2,
+        "top": 3,
+        "noAttempt": false
+       },
+       {
+        "zone": 2,
+        "top": 0,
+        "noAttempt": false
+       },
+       {
+        "zone": 0,
+        "top": 0,
+        "noAttempt": false
+       }
+      ],
+      "hold": 0,
+      "plus": false,
+      "top": false
+     },
+     {
+      "id": 4,
+      "name": "Dora Brandl",
+      "bib": "4",
+      "prev": 0,
+      "dns": true,
+      "time": 0,
+      "boulder": [
+       {
+        "zone": 0,
+        "top": 0,
+        "noAttempt": false
+       },
+       {
+        "zone": 0,
+        "top": 0,
+        "noAttempt": false
+       },
+       {
+        "zone": 0,
+        "top": 0,
+        "noAttempt": false
+       },
+       {
+        "zone": 0,
+        "top": 0,
+        "noAttempt": false
+       },
+       {
+        "zone": 0,
+        "top": 0,
+        "noAttempt": false
+       }
+      ],
+      "hold": 0,
+      "plus": false,
+      "top": false
+     }
+    ]
+   },
+   "expected": [
+    {
+     "id": 2,
+     "displayName": "LEITNER Ben",
+     "place": 1,
+     "shared": false,
+     "dns": false,
+     "key": 697,
+     "label": "69,7",
+     "topAttempts": 4,
+     "zoneAttempts": 5,
+     "previousRoundPlace": 0
+    },
+    {
+     "id": 3,
+     "displayName": "WIMMER Clara",
+     "place": 2,
+     "shared": false,
+     "dns": false,
+     "key": 697,
+     "label": "69,7",
+     "topAttempts": 4,
+     "zoneAttempts": 6,
+     "previousRoundPlace": 0
+    },
+    {
+     "id": 1,
+     "displayName": "MOSER Anna",
+     "place": 3,
+     "shared": false,
+     "dns": false,
+     "key": 696,
+     "label": "69,6",
+     "topAttempts": 4,
+     "zoneAttempts": 7,
+     "previousRoundPlace": 0
+    },
+    {
+     "id": 4,
+     "displayName": "BRANDL Dora",
+     "place": null,
+     "shared": false,
+     "dns": true,
+     "key": 0,
+     "label": "0,0",
+     "topAttempts": 0,
+     "zoneAttempts": 0,
+     "previousRoundPlace": 0
+    }
+   ]
+  },
+  {
+   "label": "Lead Halbfinale mit Countback",
+   "input": {
+    "discipline": "lead",
+    "round": "halb",
+    "numBoulders": 4,
+    "numHolds": 40,
+    "athletes": [
+     {
+      "id": 1,
+      "name": "Anna Moser",
+      "bib": "12",
+      "prev": 3,
+      "dns": false,
+      "time": 0,
+      "boulder": [
+       {
+        "zone": 0,
+        "top": 0,
+        "noAttempt": false
+       },
+       {
+        "zone": 0,
+        "top": 0,
+        "noAttempt": false
+       },
+       {
+        "zone": 0,
+        "top": 0,
+        "noAttempt": false
+       },
+       {
+        "zone": 0,
+        "top": 0,
+        "noAttempt": false
+       }
+      ],
+      "hold": 31,
+      "plus": true,
+      "top": false
+     },
+     {
+      "id": 2,
+      "name": "Ben Leitner",
+      "bib": "7",
+      "prev": 2,
+      "dns": false,
+      "time": 0,
+      "boulder": [
+       {
+        "zone": 0,
+        "top": 0,
+        "noAttempt": false
+       },
+       {
+        "zone": 0,
+        "top": 0,
+        "noAttempt": false
+       },
+       {
+        "zone": 0,
+        "top": 0,
+        "noAttempt": false
+       },
+       {
+        "zone": 0,
+        "top": 0,
+        "noAttempt": false
+       }
+      ],
+      "hold": 29,
+      "plus": false,
+      "top": false
+     },
+     {
+      "id": 3,
+      "name": "Clara Wimmer",
+      "bib": "23",
+      "prev": 1,
+      "dns": false,
+      "time": 0,
+      "boulder": [
+       {
+        "zone": 0,
+        "top": 0,
+        "noAttempt": false
+       },
+       {
+        "zone": 0,
+        "top": 0,
+        "noAttempt": false
+       },
+       {
+        "zone": 0,
+        "top": 0,
+        "noAttempt": false
+       },
+       {
+        "zone": 0,
+        "top": 0,
+        "noAttempt": false
+       }
+      ],
+      "hold": 31,
+      "plus": true,
+      "top": false
+     }
+    ]
+   },
+   "expected": [
+    {
+     "id": 3,
+     "displayName": "WIMMER Clara",
+     "place": 1,
+     "shared": false,
+     "dns": false,
+     "key": 63,
+     "label": "31+",
+     "previousRoundPlace": 1,
+     "timeSeconds": 0
+    },
+    {
+     "id": 1,
+     "displayName": "MOSER Anna",
+     "place": 2,
+     "shared": false,
+     "dns": false,
+     "key": 63,
+     "label": "31+",
+     "previousRoundPlace": 3,
+     "timeSeconds": 0
+    },
+    {
+     "id": 2,
+     "displayName": "LEITNER Ben",
+     "place": 3,
+     "shared": false,
+     "dns": false,
+     "key": 58,
+     "label": "29",
+     "previousRoundPlace": 2,
+     "timeSeconds": 0
+    }
+   ]
+  },
+  {
+   "label": "Lead Qualifikation: geteilte Plätze",
+   "input": {
+    "discipline": "lead",
+    "round": "quali",
+    "numBoulders": 4,
+    "numHolds": 40,
+    "athletes": [
+     {
+      "id": 1,
+      "name": "Anna Moser",
+      "bib": "12",
+      "prev": 3,
+      "dns": false,
+      "time": 0,
+      "boulder": [
+       {
+        "zone": 0,
+        "top": 0,
+        "noAttempt": false
+       },
+       {
+        "zone": 0,
+        "top": 0,
+        "noAttempt": false
+       },
+       {
+        "zone": 0,
+        "top": 0,
+        "noAttempt": false
+       },
+       {
+        "zone": 0,
+        "top": 0,
+        "noAttempt": false
+       }
+      ],
+      "hold": 31,
+      "plus": true,
+      "top": false
+     },
+     {
+      "id": 2,
+      "name": "Ben Leitner",
+      "bib": "7",
+      "prev": 2,
+      "dns": false,
+      "time": 0,
+      "boulder": [
+       {
+        "zone": 0,
+        "top": 0,
+        "noAttempt": false
+       },
+       {
+        "zone": 0,
+        "top": 0,
+        "noAttempt": false
+       },
+       {
+        "zone": 0,
+        "top": 0,
+        "noAttempt": false
+       },
+       {
+        "zone": 0,
+        "top": 0,
+        "noAttempt": false
+       }
+      ],
+      "hold": 29,
+      "plus": false,
+      "top": false
+     },
+     {
+      "id": 3,
+      "name": "Clara Wimmer",
+      "bib": "23",
+      "prev": 1,
+      "dns": false,
+      "time": 0,
+      "boulder": [
+       {
+        "zone": 0,
+        "top": 0,
+        "noAttempt": false
+       },
+       {
+        "zone": 0,
+        "top": 0,
+        "noAttempt": false
+       },
+       {
+        "zone": 0,
+        "top": 0,
+        "noAttempt": false
+       },
+       {
+        "zone": 0,
+        "top": 0,
+        "noAttempt": false
+       }
+      ],
+      "hold": 31,
+      "plus": true,
+      "top": false
+     }
+    ]
+   },
+   "expected": [
+    {
+     "id": 1,
+     "displayName": "MOSER Anna",
+     "place": 1,
+     "shared": true,
+     "dns": false,
+     "key": 63,
+     "label": "31+",
+     "previousRoundPlace": 0,
+     "timeSeconds": 0
+    },
+    {
+     "id": 3,
+     "displayName": "WIMMER Clara",
+     "place": 1,
+     "shared": true,
+     "dns": false,
+     "key": 63,
+     "label": "31+",
+     "previousRoundPlace": 0,
+     "timeSeconds": 0
+    },
+    {
+     "id": 2,
+     "displayName": "LEITNER Ben",
+     "place": 3,
+     "shared": false,
+     "dns": false,
+     "key": 58,
+     "label": "29",
+     "previousRoundPlace": 0,
+     "timeSeconds": 0
+    }
+   ]
+  },
+  {
+   "label": "Lead Finale: Kletterzeit entscheidet um Podiumsplätze",
+   "input": {
+    "discipline": "lead",
+    "round": "finale",
+    "numBoulders": 4,
+    "numHolds": 40,
+    "athletes": [
+     {
+      "id": 1,
+      "name": "Anna Moser",
+      "bib": "12",
+      "prev": 0,
+      "dns": false,
+      "time": 214,
+      "boulder": [
+       {
+        "zone": 0,
+        "top": 0,
+        "noAttempt": false
+       },
+       {
+        "zone": 0,
+        "top": 0,
+        "noAttempt": false
+       },
+       {
+        "zone": 0,
+        "top": 0,
+        "noAttempt": false
+       },
+       {
+        "zone": 0,
+        "top": 0,
+        "noAttempt": false
+       }
+      ],
+      "hold": 31,
+      "plus": true,
+      "top": false
+     },
+     {
+      "id": 2,
+      "name": "Ben Leitner",
+      "bib": "7",
+      "prev": 2,
+      "dns": false,
+      "time": 0,
+      "boulder": [
+       {
+        "zone": 0,
+        "top": 0,
+        "noAttempt": false
+       },
+       {
+        "zone": 0,
+        "top": 0,
+        "noAttempt": false
+       },
+       {
+        "zone": 0,
+        "top": 0,
+        "noAttempt": false
+       },
+       {
+        "zone": 0,
+        "top": 0,
+        "noAttempt": false
+       }
+      ],
+      "hold": 29,
+      "plus": false,
+      "top": false
+     },
+     {
+      "id": 3,
+      "name": "Clara Wimmer",
+      "bib": "23",
+      "prev": 0,
+      "dns": false,
+      "time": 198,
+      "boulder": [
+       {
+        "zone": 0,
+        "top": 0,
+        "noAttempt": false
+       },
+       {
+        "zone": 0,
+        "top": 0,
+        "noAttempt": false
+       },
+       {
+        "zone": 0,
+        "top": 0,
+        "noAttempt": false
+       },
+       {
+        "zone": 0,
+        "top": 0,
+        "noAttempt": false
+       }
+      ],
+      "hold": 31,
+      "plus": true,
+      "top": false
+     }
+    ]
+   },
+   "expected": [
+    {
+     "id": 3,
+     "displayName": "WIMMER Clara",
+     "place": 1,
+     "shared": false,
+     "dns": false,
+     "key": 63,
+     "label": "31+",
+     "previousRoundPlace": 0,
+     "timeSeconds": 198
+    },
+    {
+     "id": 1,
+     "displayName": "MOSER Anna",
+     "place": 2,
+     "shared": false,
+     "dns": false,
+     "key": 63,
+     "label": "31+",
+     "previousRoundPlace": 0,
+     "timeSeconds": 214
+    },
+    {
+     "id": 2,
+     "displayName": "LEITNER Ben",
+     "place": 3,
+     "shared": false,
+     "dns": false,
+     "key": 58,
+     "label": "29",
+     "previousRoundPlace": 2,
+     "timeSeconds": 0
+    }
+   ]
+  }
+ ],
+ "exchange": {
+  "hinweis": "encoded muss zeichengenau stimmen; decode(encoded) muss payload ergeben. Link = \"https://johannesvollmer.de/walljudge#w=\" + encoded.",
+  "setup": {
+   "payload": {
+    "v": 1,
+    "k": "s",
+    "c": "demo01",
+    "d": "b",
+    "r": "quali",
+    "n": 4,
+    "R": 40,
+    "l": 300,
+    "t": "West Cup",
+    "ag": "AK",
+    "sx": "weiblich",
+    "a": [
+     [
+      1,
+      "Anna Moser",
+      0,
+      0,
+      ""
+     ],
+     [
+      2,
+      "Ben Leitner",
+      0,
+      0,
+      ""
+     ],
+     [
+      3,
+      "Clara Wimmer",
+      0,
+      0,
+      ""
+     ],
+     [
+      4,
+      "Dora Brandl",
+      0,
+      0,
+      ""
+     ]
+    ]
+   },
+   "encoded": "s1~demo01~b~quali~4~14~8c~West_Cup~AK~weiblich~1*Anna_Moser.2*Ben_Leitner.3*Clara_Wimmer.4*Dora_Brandl",
+   "link": "https://johannesvollmer.de/walljudge#w=s1~demo01~b~quali~4~14~8c~West_Cup~AK~weiblich~1*Anna_Moser.2*Ben_Leitner.3*Clara_Wimmer.4*Dora_Brandl"
+  },
+  "boulderResults": {
+   "payload": {
+    "v": 1,
+    "k": "r",
+    "c": "demo01",
+    "d": "b",
+    "f": "Kim Berger",
+    "at": 0,
+    "sg": 0,
+    "bs": [
+     0,
+     1
+    ],
+    "a": [
+     [
+      1,
+      0,
+      1,
+      1,
+      0,
+      2,
+      3,
+      0
+     ],
+     [
+      2,
+      0,
+      1,
+      2,
+      0,
+      1,
+      2,
+      0
+     ],
+     [
+      3,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      4,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    ]
+   },
+   "encoded": "r1~demo01~b~Kim_Berger~0~0~01~1:1,1,2,3.2:1,2,1,2.3:1,1,1,0.4:0,0,0,0"
+  },
+  "leadResults": {
+   "payload": {
+    "v": 1,
+    "k": "r",
+    "c": "demo01",
+    "d": "l",
+    "f": "",
+    "at": 0,
+    "sg": 0,
+    "bs": [],
+    "a": [
+     [
+      1,
+      0,
+      31,
+      1,
+      0,
+      0
+     ],
+     [
+      2,
+      0,
+      29,
+      0,
+      0,
+      0
+     ],
+     [
+      3,
+      0,
+      31,
+      1,
+      0,
+      0
+     ]
+    ]
+   },
+   "encoded": "r1~demo01~l~~0~0~~1:v,1,0,0.2:t,0,0,0.3:v,1,0,0"
+  },
+  "roundTrip": true,
+  "rejected": [
+   {
+    "input": "hallo",
+    "message": "Das ist kein Wertungs-Link. Er beginnt mit „https://johannesvollmer.de/walljudge#w=“."
+   },
+   {
+    "input": "https://johannesvollmer.de/walljudge#w=eyJhYmMi",
+    "message": "Der Link ist unvollständig oder beschädigt. Bitte erneut scannen oder senden lassen."
+   },
+   {
+    "input": "https://johannesvollmer.de/walljudge#w=s1~x~b",
+    "message": "Der Link ist unvollständig oder beschädigt. Bitte erneut scannen oder senden lassen."
+   }
+  ],
+  "legacyLink": {
+   "input": "https://johannesvollmer.de/wertung#w=s1~demo01~b~quali~4~14~8c~West_Cup~AK~weiblich~1*Anna_Moser.2*Ben_Leitner.3*Clara_Wimmer.4*Dora_Brandl",
+   "accepted": true
+  }
+ },
+ "pdf": {
+  "fileName": "Jury-Protokoll West Cup Boulder AK weiblich Halbfinale 2026-12-07.pdf",
+  "fileNameInput": {
+   "title": "West Cup",
+   "discipline": "boulder",
+   "age": "AK",
+   "sex": "weiblich",
+   "round": "halb",
+   "signedAt": 1796666700000,
+   "amendments": 0
+  },
+  "amendedFileName": "Jury-Protokoll West Cup Boulder AK weiblich Halbfinale Fassung 2 2026-12-07.pdf"
+ }
+}
