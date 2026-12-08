@@ -1,0 +1,48 @@
+/* Zustand der App: ein Objekt, ein Eintrag im localStorage. Uhr, Speicher und Zufall kommen von außen,
+   damit Tests sie steuern können. Die Wertung selbst liegt in core/ und wird hier nur aufgerufen. */
+import { initialState, newCompId, toSaved, fromSaved, STORAGE_KEY, VOLATILE } from './core/model.mjs';
+
+export class Store {
+  constructor(opts) {
+    const o = opts || {};
+    this.storage = o.storage || null;
+    this.now = o.now || (() => Date.now());
+    this.random = o.random || Math.random;
+    this.listeners = new Set();
+    this.rev = 0;
+    this.iv = null;
+    this.subscribe = (fn) => { this.listeners.add(fn); return () => this.listeners.delete(fn); };
+    this.getRev = () => this.rev;
+    this.state = initialState(newCompId(this.random));
+    const saved = this.load();
+    if (saved) this.state = Object.assign(this.state, saved, VOLATILE);
+  }
+
+  /* ---------- Anbindung an die Oberfläche ---------- */
+  emit() { this.rev++; this.listeners.forEach(fn => fn()); }
+
+  st() { return this.state; }
+  /* Änderung übernehmen und speichern */
+  upd(p) { this.state = Object.assign({}, this.state, p); this.save(); this.emit(); }
+  /* Änderung nur für die Anzeige (wird nicht gespeichert) */
+  setState(p) { this.state = Object.assign({}, this.state, p); this.emit(); }
+
+  /* ---------- Speicher: nur auf diesem Gerät ---------- */
+  save() { try { if (this.storage) this.storage.setItem(STORAGE_KEY, toSaved(this.state)); } catch (e) { /* voller oder gesperrter Speicher: weiterarbeiten */ } }
+  load() { try { return this.storage ? fromSaved(this.storage.getItem(STORAGE_KEY)) : null; } catch (e) { return null; } }
+  clearSaved() { try { if (this.storage) this.storage.removeItem(STORAGE_KEY); } catch (e) { /* nichts zu löschen */ } }
+  /* Neuen Wettbewerb beginnen: alles löschen, neue Kennung */
+  reset() { this.clearSaved(); this.state = initialState(newCompId(this.random)); this.save(); this.emit(); }
+
+  /* ---------- Zustandsänderungen ---------- */
+  setAf(id, fn) { const s = this.st(); this.upd({ athletes: s.athletes.map(a => (a.id === id ? Object.assign({}, a, fn(a)) : a)) }); }
+  setCell(id, k, fn, extra) {
+    const s = this.st();
+    this.upd(Object.assign({ blocked: null, last: { id: id, k: k }, athletes: s.athletes.map(a => {
+      if (a.id !== id) return a;
+      const b = a.b.slice(); b[k] = Object.assign({}, b[k], fn(b[k])); return Object.assign({}, a, { b: b });
+    }) }, extra || {}));
+  }
+
+
+}

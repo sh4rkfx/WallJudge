@@ -1,0 +1,47 @@
+/* WallJudge: Farben und Maße als Tokens (Abschnitt 8 des Auftrags). Die Elemente tragen ihre Stile wie im Prototyp selbst;
+   hier steht nur, was sich nicht am Element ausdrücken lässt. */
+.wj-root {
+  --wj-petrol: #22383c;
+  --wj-teal: #4a6b70;
+  --wj-terra: #c97b4a;
+  --wj-green: #5fa38f;
+  --wj-ink: #1a1a1a;
+  --wj-grey: #555555;
+  --wj-steel: #7d8c99;
+  --wj-rule: #d0d7e0;
+  --wj-surface: #f5f7fa;
+  --wj-zone: #e3ebec;
+  --wj-done: #eef6f3;
+  --wj-ask: #fbf3ee;
+  --wj-invalid: #8e3b2a;
+  --wj-invalid-bg: #fbf1ee;
+  --wj-warn: #8a4b24;
+  --wj-radius: 4px;
+  line-height: 1.55;
+  -webkit-text-size-adjust: 100%;
+}
+
+.wj-root button,
+.wj-root a,
+.wj-root input,
+.wj-root textarea {
+  touch-action: manipulation;
+}
+
+.wj-root [aria-disabled='true'] {
+  cursor: not-allowed;
+}
+
+/* Nur für Screenreader */
+.wj-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+

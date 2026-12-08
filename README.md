@@ -1,9 +1,11 @@
 # WallJudge
 
-Wertung für Kletterwettkämpfe (Boulder und Lead, Regeln von World Climbing 2026). Dieser Stand enthält die Wertungslogik als reine Funktionen; die Seite `/walljudge` folgt mit Story 2.
+Wertungs-App für Kletterwettkämpfe (Boulder und Lead, Regeln von World Climbing 2026) unter `/walljudge`.
 
 Die App ist eine Portierung des Prototyps aus `docs/walljudge-handoff/` (Auftrag: `docs/walljudge-handoff/PROMPT.md`). Verhalten, Texte und Regeln stammen von dort.
 
+- **Kein Login, kein Server.** Alles läuft im Browser; gespeichert wird nur im `localStorage` des Geräts (Schlüssel `walljudge-v1`).
+- **Keine fremden Hosts.** IBM Plex wird mit dem Projekt ausgeliefert (`@fontsource`), es gibt keine CDN-Skripte und keine Analytics.
 - **Wertung als reine Funktionen** in `src/walljudge/core/` – ohne DOM, ohne `window`, ohne Uhr.
 
 ## Stand
@@ -13,17 +15,20 @@ Version und Umfang stehen im [CHANGELOG](CHANGELOG.md). Jede User Story hat eine
 | Version | Story | Inhalt |
 |---|---|---|
 | 0.1.0 | #2 | Wertung als reine Funktionen (Boulder, Lead, Ranglisten, Namen, Titel) |
+| 0.2.0 | #3 | Seite `/walljudge`, Setup, automatisches Speichern |
 
 ## Entwickeln
 
 ```
 npm install
+npm run dev        # http://localhost:3000/walljudge
 npm test           # Unit- und Oberflächentests (Vitest)
+npm run test:e2e   # Browser-Tests gegen den Produktions-Build (Playwright)
 npm run lint
 npm run build
 ```
 
-Voraussetzung: Node.js 22.
+Voraussetzung: Node.js 22. Die Browser-Tests brauchen einen Chromium für Playwright (`npx playwright install chromium`).
 Next.js sendet beim Bauen anonyme Telemetrie an Vercel; mit `NEXT_TELEMETRY_DISABLED=1` ist sie aus. Die ausgelieferte Seite ist davon nicht betroffen.
 
 ## Aufbau
@@ -33,7 +38,11 @@ Next.js sendet beim Bauen anonyme Telemetrie an Vercel; mit `NEXT_TELEMETRY_DISA
 | `src/walljudge/core/scoring.mjs` | Punkte, Gleichstand, Plätze (`sB`, `ev`, `cmpD`, `rank`) |
 | `src/walljudge/core/format.mjs` | Anzeige von Punkten, Zeiten, Namen und Titeln |
 | `src/walljudge/core/model.mjs` | Athlet, leerer Wettbewerb, Speicherformat |
-| `tests/unit/` | Tests je Story |
+| `src/walljudge/store.mjs` | Zustand, Speichern, Uhr |
+| `src/walljudge/view/` | Anzeigewerte und Aktionen je Bereich (aus `renderVals()` des Prototyps) |
+| `src/walljudge/ui/` | React-Komponenten (aus dem Template des Prototyps) |
+| `src/app/walljudge/` | Seite, Schriften, Tokens |
+| `tests/unit/`, `tests/ui/`, `tests/e2e/` | Tests je Story (`s01-…` bis `s12-…`) |
 | `tests/fixtures.mjs` | Beispieldaten aus dem Prototyp – nur für Tests |
 | `docs/walljudge-handoff/` | Auftrag, Prototyp, Soll-Daten, Bildschirmfotos, Beispiel-PDFs, Logo |
 
@@ -43,7 +52,11 @@ Die Funktionsnamen in `core/` entsprechen denen im Prototyp, damit sich beide Se
 
 Jeder Testname beginnt mit der Kennung des Akzeptanzkriteriums, zum Beispiel `[S3-AC2]` für Story 3, Kriterium 2. Die Kriterien stehen in den Issues der Stories. Soll-Vorgabe für die reinen Funktionen ist `docs/walljudge-handoff/reference/golden/golden.json`.
 
+## Bedienung in Kürze
+
+1. **Setup:** Wettbewerb anlegen (Titel, Disziplin, Runde, Athletinnen und Athleten) oder das Setup vom Jurypräsidenten übernehmen.
 
 ## Hinweise zum Einbau in johannesvollmer.de
 
 - Dieses Projekt ist eigenständig. `src/game/engine.mjs` mit `score` gibt es hier nicht; die Boulder-Punkte berechnet `sB` in `core/scoring.mjs`. Beim Einbau in die Website ist zu prüfen, ob `score` dieselben Ergebnisse liefert (Soll: `golden.json → boulderPoints`).
+- Der Link „johannesvollmer.de“ in der Kopfzeile zeigt auf `/`.
