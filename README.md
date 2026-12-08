@@ -26,6 +26,7 @@ Version und Umfang stehen im [CHANGELOG](CHANGELOG.md). Jede User Story hat eine
 | 0.7.0 | #8 | Jury-Protokoll als PDF |
 | 0.8.0 | #9 | Eigene Boulder je Gerät, Teil-Protokoll |
 | 0.9.0 | #10 | Austausch per QR-Code und Link |
+| 0.10.0 | #11 | Layouts für Handy, Tablet und Desktop |
 
 ## Entwickeln
 
@@ -66,6 +67,7 @@ Die Funktionsnamen in `core/` entsprechen denen im Prototyp, damit sich beide Se
 
 Jeder Testname beginnt mit der Kennung des Akzeptanzkriteriums, zum Beispiel `[S3-AC2]` für Story 3, Kriterium 2. Die Kriterien stehen in den Issues der Stories. Soll-Vorgabe für die reinen Funktionen ist `docs/walljudge-handoff/reference/golden/golden.json`.
 Für die Beispiel-PDFs in `docs/walljudge-handoff/reference/pdf-beispiele/` prüfen die Tests Gleichheit Byte für Byte.
+Die Bildschirmfotos für den Abgleich mit `docs/walljudge-handoff/reference/screens/` entstehen beim Browser-Test in `test-results/screens/`.
 
 ## Bedienung in Kürze
 

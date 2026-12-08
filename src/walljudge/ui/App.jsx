@@ -5,6 +5,7 @@ import { useEffect } from 'react';
 import { Store } from '../store.mjs';
 import { buildView } from '../view/index.mjs';
 import { css } from './css.mjs';
+import { useLayout } from './useLayout.mjs';
 import { Header } from './Header.jsx';
 import { Tabs } from './Tabs.jsx';
 import { Setup } from './Setup.jsx';
@@ -29,6 +30,7 @@ export function App({ store, layout }) {
 
 function Loaded({ store, layout }) {
   useSyncExternalStore(store.subscribe, store.getRev, store.getRev);
+  const auto = useLayout();
   useEffect(() => {
     store.start();
     return () => store.stop();
@@ -37,7 +39,6 @@ function Loaded({ store, layout }) {
     /* Link mit Daten: Vorschau zeigen und das Fragment aus der Adresse entfernen */
     if (store.openHash(window.location.hash)) window.history.replaceState(null, '', window.location.pathname + window.location.search);
   }, [store]);
-  const auto = 'mobile';
   const v = buildView(store, layout || auto);
   return (
     <div className="wj-root" style={css(v.rootStyle)}>

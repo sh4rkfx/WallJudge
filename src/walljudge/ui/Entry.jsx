@@ -1,6 +1,7 @@
 import { Fragment } from 'react';
 import { css } from './css.mjs';
 import { MinePicker } from './MinePicker.jsx';
+import { EntryMatrix } from './EntryMatrix.jsx';
 import { Panel } from './Panel.jsx';
 
 export function Entry({ v }) {
@@ -54,6 +55,7 @@ export function Entry({ v }) {
             </div>
           </>
         )}
+        {v.isSplit && <EntryMatrix v={v} />}
         {v.showPlaceholder && (
           <>
             <p style={css("margin: 0; padding: 16px; border: 1px dashed #7D8C99; border-radius: 4px; background: #F5F7FA; font-size: 14px; line-height: 1.55; color: #1A1A1A")}>Tippe auf ein Feld, um ein Ergebnis einzutragen. „Weiter“ springt in Rotationsreihenfolge: erst alle am selben Boulder, dann der nächste Boulder.</p>

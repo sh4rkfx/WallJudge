@@ -2,6 +2,17 @@
 
 Alle Änderungen an WallJudge. Jede User Story hat eine eigene Version ([Semantic Versioning](https://semver.org/lang/de/)): neue Funktion = Minor, Korrektur = Patch.
 
+## [0.10.0] – 2026-12-08
+
+Story 10 (#11): Layouts für Handy, Tablet und Desktop
+
+### Hinzugefügt
+
+- Breakpoints 768, 1024 und 1280 px: Handy mit vier Tabs, Tablet und Desktop mit „Wertung“ (Eingabe und Rangliste zusammen).
+- Eingabe als Matrix mit Kopfzeile auf Tablet und Desktop; Rangliste 400 bzw. 440 px.
+- Größere Tippflächen auf Tablet und Desktop.
+- Bildschirmfotos der Vorlagen-Zustände beim Browser-Test.
+
 ## [0.9.0] – 2026-12-08
 
 Story 9 (#10): Austausch zwischen Geräten
