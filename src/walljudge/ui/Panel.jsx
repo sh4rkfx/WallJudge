@@ -1,6 +1,7 @@
 import { Fragment } from 'react';
 import { css } from './css.mjs';
 import { BoulderNach } from './BoulderNach.jsx';
+import { BoulderLive } from './BoulderLive.jsx';
 
 export function Panel({ v }) {
   return (
@@ -33,7 +34,15 @@ export function Panel({ v }) {
             )}
             {v.pNotNa && (
               <>
+                <div role="group" aria-label="Eingabeart" style={css("display: flex; border: 1px solid #22383C; border-radius: 4px; overflow: hidden; align-self: flex-start")}>
+                  {v.modeSwitch.map((m, i) => (
+                    <Fragment key={i}>
+                      <button type="button" aria-pressed={m.sel} onClick={m.pick} style={css(m.style)}>{m.label}</button>
+                    </Fragment>
+                  ))}
+                </div>
                 {v.modeN && <BoulderNach v={v} />}
+                {v.modeLive && <BoulderLive v={v} />}
                 {v.hasBlocked && (
                   <>
                     <div role="alert" style={css("display: flex; gap: 8px; padding: 12px; border: 1px solid #8E3B2A; border-radius: 4px; background: #FBF1EE; color: #8E3B2A; font-size: 14px; line-height: 1.55")}>

@@ -44,5 +44,16 @@ export class Store {
     }) }, extra || {}));
   }
 
+  /* ---------- Uhr: zweimal je Sekunde ---------- */
+  tick() {
+    const s = this.state; if (!s || !s.athletes) return;
+    const now = this.now();
+    const limB = (s.limitB || 300) * 1000;
+    const exp = (c) => c && c.t0 && !c.over && now - c.t0 >= limB;
+    if (s.disc === 'boulder' && s.athletes.some(a => a.b.some(exp))) return this.upd({ athletes: this.st().athletes.map(a => a.b.some(exp) ? Object.assign({}, a, { b: a.b.map(c => exp(c) ? Object.assign({}, c, { over: true }) : c) }) : a) });
+    if (s.athletes.some(a => a.lst === 'klettert') || (s.disc === 'boulder' && s.athletes.some(a => a.b.some(c => c.t0 && !c.over && !c.t)))) this.emit();
+  }
+  start() { if (!this.iv) this.iv = setInterval(() => this.tick(), 500); }
+  stop() { clearInterval(this.iv); this.iv = null; clearTimeout(this.lpT); clearInterval(this.lpRaf); }
 
 }

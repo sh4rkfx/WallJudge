@@ -18,6 +18,7 @@ Version und Umfang stehen im [CHANGELOG](CHANGELOG.md). Jede User Story hat eine
 | 0.1.0 | #2 | Wertung als reine Funktionen (Boulder, Lead, Ranglisten, Namen, Titel) |
 | 0.2.0 | #3 | Seite `/walljudge`, Setup, automatisches Speichern |
 | 0.3.0 | #4 | Boulder nachtragen, Rangliste |
+| 0.4.0 | #5 | Boulder live mit Zeit je Boulder |
 
 ## Entwickeln
 

@@ -2,6 +2,16 @@
 
 Alle Änderungen an WallJudge. Jede User Story hat eine eigene Version ([Semantic Versioning](https://semver.org/lang/de/)): neue Funktion = Minor, Korrektur = Patch.
 
+## [0.4.0] – 2026-12-08
+
+Story 4 (#5): Boulder live
+
+### Hinzugefügt
+
+- „Neuer Versuch“, „Zone gehalten“, „Top“ und „Letzten Versuch zurücknehmen“.
+- Zeit je Boulder als Countdown mit „Zeit starten“ und „Zeit zurücksetzen“.
+- Nach Ablauf: „Zeit abgelaufen“, kein neuer Versuch, Zone und Top im laufenden Versuch weiter möglich.
+
 ## [0.3.0] – 2026-12-08
 
 Story 3 (#4): Boulder nachtragen und Rangliste
