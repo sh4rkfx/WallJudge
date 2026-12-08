@@ -1,6 +1,7 @@
 'use client';
 
 import { useSyncExternalStore } from 'react';
+import { useEffect } from 'react';
 import { Store } from '../store.mjs';
 import { buildView } from '../view/index.mjs';
 import { css } from './css.mjs';
@@ -23,6 +24,10 @@ export function App({ store, layout }) {
 
 function Loaded({ store, layout }) {
   useSyncExternalStore(store.subscribe, store.getRev, store.getRev);
+  useEffect(() => {
+    store.start();
+    return () => store.stop();
+  }, [store]);
   const auto = 'mobile';
   const v = buildView(store, layout || auto);
   return (
