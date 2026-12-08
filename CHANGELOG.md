@@ -2,6 +2,17 @@
 
 Alle Änderungen an WallJudge. Jede User Story hat eine eigene Version ([Semantic Versioning](https://semver.org/lang/de/)): neue Funktion = Minor, Korrektur = Patch.
 
+## [0.5.0] – 2026-12-08
+
+Story 5 (#6): Lead
+
+### Hinzugefügt
+
+- Nachtragen: Griff mit −5, −, +, +5, Schalter „Plus (+)“, „Top (Umlenkung geclippt)“.
+- Live-Protokoll: Start, Griff für Griff, Doppeltipp-Schutz (700 ms), 2 Sekunden halten für Top, „Wie endete der Versuch?“.
+- Kletterzeit mit selbsttätigem Ende bei Ablauf; Korrektur im Finale.
+- Lead-Rangliste mit Countback und Kletterzeit im Finale.
+
 ## [0.4.0] – 2026-12-08
 
 Story 4 (#5): Boulder live

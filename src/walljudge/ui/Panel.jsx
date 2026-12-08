@@ -2,6 +2,8 @@ import { Fragment } from 'react';
 import { css } from './css.mjs';
 import { BoulderNach } from './BoulderNach.jsx';
 import { BoulderLive } from './BoulderLive.jsx';
+import { LeadLive } from './LeadLive.jsx';
+import { LeadNach } from './LeadNach.jsx';
 
 export function Panel({ v }) {
   return (
@@ -54,6 +56,19 @@ export function Panel({ v }) {
                 <button type="button" onClick={v.naToggle} style={css("min-height: 44px; padding: 0 4px; border: 0; background: transparent; color: #22383C; font: 500 14px 'IBM Plex Sans', sans-serif; text-decoration: underline; cursor: pointer; align-self: flex-start; color: #555555")}>Kein Versuch</button>
               </>
             )}
+          </>
+        )}
+        {v.pIsL && (
+          <>
+            <div role="group" aria-label="Eingabeart" style={css("display: flex; border: 1px solid #22383C; border-radius: 4px; overflow: hidden; align-self: flex-start")}>
+              {v.modeSwitch.map((m, i) => (
+                <Fragment key={i}>
+                  <button type="button" aria-pressed={m.sel} onClick={m.pick} style={css(m.style)}>{m.label}</button>
+                </Fragment>
+              ))}
+            </div>
+            {v.leadLive && <LeadLive v={v} />}
+            {v.leadN && <LeadNach v={v} />}
           </>
         )}
         {v.pIsD && (

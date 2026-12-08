@@ -19,6 +19,7 @@ Version und Umfang stehen im [CHANGELOG](CHANGELOG.md). Jede User Story hat eine
 | 0.2.0 | #3 | Seite `/walljudge`, Setup, automatisches Speichern |
 | 0.3.0 | #4 | Boulder nachtragen, Rangliste |
 | 0.4.0 | #5 | Boulder live mit Zeit je Boulder |
+| 0.5.0 | #6 | Lead: Nachtragen und Live-Protokoll |
 
 ## Entwickeln
 
