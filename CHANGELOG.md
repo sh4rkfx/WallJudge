@@ -2,6 +2,16 @@
 
 Alle Änderungen an WallJudge. Jede User Story hat eine eigene Version ([Semantic Versioning](https://semver.org/lang/de/)): neue Funktion = Minor, Korrektur = Patch.
 
+## [0.12.0] – 2026-12-08
+
+Story 12 (#13): Tastatur und Screenreader
+
+### Hinzugefügt
+
+- Sichtbarer Tastaturfokus auf allen Bedienelementen.
+- Tabs mit Pfeiltasten, Pos1 und Ende; Rückfrage mit Fokus und Escape.
+- Tests für Rollen, Ansagen, Kontrast und fremde Hosts im Produktions-Build.
+
 ## [0.11.0] – 2026-12-08
 
 Story 11 (#12): Logo, Metadaten und Weiterleitung
