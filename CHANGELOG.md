@@ -35,3 +35,11 @@ Story 1 (#2): Wertung als reine Funktionen
 - Boulder-Punkte in Zehnteln (`sB`), Gleichstand (`cmpD`), Plätze mit geteilten Plätzen und DNS (`rank`), Lead-Schlüssel und Kletterzeit im Finale.
 - Anzeige von Namen („NACHNAME Vorname“), Titeln, Punkten und Zeiten.
 - Tests gegen `golden.json` und die Referenztests 01 und 02 (offizielle Ergebnisliste, Zonen-Tie-Break).
+
+## [0.0.1] – 2026-12-08
+
+Story CI (#26): Automatische Prüfung
+
+### Hinzugefügt
+
+- GitHub Actions (`.github/workflows/ci.yml`): Lint, Tests, Produktions-Build und Browser-Tests bei jedem Pull Request und jedem Push auf `main`.
