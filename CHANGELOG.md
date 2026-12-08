@@ -2,6 +2,16 @@
 
 Alle Änderungen an WallJudge. Jede User Story hat eine eigene Version ([Semantic Versioning](https://semver.org/lang/de/)): neue Funktion = Minor, Korrektur = Patch.
 
+## [0.7.0] – 2026-12-08
+
+Story 7 (#8): Jury-Protokoll als PDF
+
+### Hinzugefügt
+
+- PDF ohne Bibliothek: A4, Boulder quer, Lead hoch, Helvetica; Logo als Vektor, Tabelle, Fußnoten, Notizen, Unterschriftsblock, Fußzeile mit Seitenzahl.
+- Die sechs Beispiel-PDFs des Prototyps entstehen Byte für Byte.
+- „Jury-Protokoll senden“ über den Teilen-Dialog des Geräts, sonst Speichern mit Meldung; „Als PDF speichern“.
+
 ## [0.6.0] – 2026-12-08
 
 Story 6 (#7): Abschluss und Unterschrift
