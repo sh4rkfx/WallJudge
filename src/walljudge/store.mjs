@@ -2,6 +2,7 @@
    damit Tests sie steuern können. Die Wertung selbst liegt in core/ und wird hier nur aufgerufen. */
 import { initialState, newCompId, toSaved, fromSaved, STORAGE_KEY, VOLATILE } from './core/model.mjs';
 import { derive } from './core/model.mjs';
+import { parseIn } from './core/exchange.mjs';
 
 export class Store {
   constructor(opts) {
@@ -76,4 +77,10 @@ export class Store {
   start() { if (!this.iv) this.iv = setInterval(() => this.tick(), 500); }
   stop() { clearInterval(this.iv); this.iv = null; clearTimeout(this.lpT); clearInterval(this.lpRaf); }
 
+  /* ---------- Link beim Öffnen der Seite: nur Vorschau, nie automatisch übernehmen ---------- */
+  openHash(hash) {
+    if (!/[#&]w=/.test(hash || '')) return false;
+    this.upd(parseIn(hash, this.st()));
+    return true;
+  }
 }

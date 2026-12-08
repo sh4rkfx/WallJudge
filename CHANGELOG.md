@@ -2,6 +2,18 @@
 
 Alle Änderungen an WallJudge. Jede User Story hat eine eigene Version ([Semantic Versioning](https://semver.org/lang/de/)): neue Funktion = Minor, Korrektur = Patch.
 
+## [0.9.0] – 2026-12-08
+
+Story 9 (#10): Austausch zwischen Geräten
+
+### Hinzugefügt
+
+- Setup und Ergebnisse als Link `https://johannesvollmer.de/walljudge#w=…`, zeichengenau wie im Prototyp; alte `/wertung`-Links werden gelesen.
+- QR-Code ohne Bibliothek, „Per WhatsApp senden“, „Link kopieren“, „Mit Kamera scannen“, „Link einfügen“.
+- Einlesen immer über eine Vorschau mit Absender, Unterschrift, Bouldern und Abweichungen; das Fragment wird aus der Adresse entfernt.
+- Übersicht je Boulder und Liste „Eingelesen“; übernommene Zellen sind gesperrt.
+- Test: keine Anfrage mit Wettkampfdaten und keine an fremde Hosts.
+
 ## [0.8.0] – 2026-12-08
 
 Story 8 (#9): Eigene Boulder je Gerät

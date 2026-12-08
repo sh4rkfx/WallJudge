@@ -13,6 +13,8 @@ import { Ranking } from './Ranking.jsx';
 import { LockSetup } from './LockSetup.jsx';
 import { Closing } from './Closing.jsx';
 import { LockEntry } from './LockEntry.jsx';
+import { Exchange } from './Exchange.jsx';
+import { Scanner } from './Scanner.jsx';
 
 let shared = null;
 const clientStore = () => shared || (shared = new Store({ storage: window.localStorage }));
@@ -31,6 +33,10 @@ function Loaded({ store, layout }) {
     store.start();
     return () => store.stop();
   }, [store]);
+  useEffect(() => {
+    /* Link mit Daten: Vorschau zeigen und das Fragment aus der Adresse entfernen */
+    if (store.openHash(window.location.hash)) window.history.replaceState(null, '', window.location.pathname + window.location.search);
+  }, [store]);
   const auto = 'mobile';
   const v = buildView(store, layout || auto);
   return (
@@ -48,6 +54,7 @@ function Loaded({ store, layout }) {
             {v.showSetup && <Setup v={v} />}
             {v.showLockSetup && <LockSetup v={v} />}
             {v.closing && <Closing v={v} />}
+            {v.showX && <Exchange v={v} />}
             {v.showMain && (
               <div style={css(v.mainStyle)}>
                 {v.showLockE && <LockEntry v={v} />}
@@ -61,6 +68,7 @@ function Loaded({ store, layout }) {
         )}
         <p aria-live="polite" className="wj-sr">{v.announce}</p>
       </div>
+      {v.scan && <Scanner store={store} scan={v.scan} />}
     </div>
   );
 }

@@ -8,6 +8,7 @@ import { boulderLive } from './boulder-live.mjs';
 import { leadPanel } from './lead.mjs';
 import { closeView } from './close.mjs';
 import { mineView } from './mine.mjs';
+import { exchangeView } from './exchange.mjs';
 
 export function buildView(S, layout) {
   const c = context(S, layout);
@@ -17,5 +18,6 @@ export function buildView(S, layout) {
   if (v.pIsL) Object.assign(v, leadPanel(c));
   Object.assign(v, closeView(c));
   Object.assign(v, mineView(c));
+  Object.assign(v, exchangeView(c));
   return v;
 }

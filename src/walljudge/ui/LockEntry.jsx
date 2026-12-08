@@ -18,6 +18,11 @@ export function LockEntry({ v }) {
             <svg role="img" aria-label={v.sigAria} viewBox="0 0 600 200" style={css("width: 150px; height: 50px; border-bottom: 1px solid #22383C")}><path d={v.signedPath} fill="none" stroke="#1A1A1A" strokeWidth="6" strokeLinecap="round" strokeLinejoin="round"></path></svg>
           </div>
           <div style={css("display: flex; gap: 8px; flex-wrap: wrap")}>
+            {v.handoverFirst && (
+              <>
+                <button type="button" onClick={v.goHandover} style={css(v.primBtnStyle)}>Ergebnisse an Auswerter übergeben</button>
+              </>
+            )}
             <button type="button" onClick={v.pdfShare} style={css(v.pdfShareStyle)}>Jury-Protokoll senden</button>
             <button type="button" onClick={v.pdfSave} style={css(v.secBtnStyle)}>Als PDF speichern</button>
           </div>
