@@ -1,0 +1,14 @@
+# Changelog
+
+Alle Änderungen an WallJudge. Jede User Story hat eine eigene Version ([Semantic Versioning](https://semver.org/lang/de/)): neue Funktion = Minor, Korrektur = Patch.
+
+## [0.1.0] – 2026-12-08
+
+Story 1 (#2): Wertung als reine Funktionen
+
+### Hinzugefügt
+
+- Projektgerüst: Next.js, Vitest, ESLint; Übergabe-Ordner unter `docs/walljudge-handoff/`.
+- Boulder-Punkte in Zehnteln (`sB`), Gleichstand (`cmpD`), Plätze mit geteilten Plätzen und DNS (`rank`), Lead-Schlüssel und Kletterzeit im Finale.
+- Anzeige von Namen („NACHNAME Vorname“), Titeln, Punkten und Zeiten.
+- Tests gegen `golden.json` und die Referenztests 01 und 02 (offizielle Ergebnisliste, Zonen-Tie-Break).
