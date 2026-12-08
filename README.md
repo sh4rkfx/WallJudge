@@ -26,6 +26,7 @@ Version und Umfang stehen im [CHANGELOG](CHANGELOG.md). Jede User Story hat eine
 | 0.8.0 | #9 | Eigene Boulder je Gerät, Teil-Protokoll |
 | 0.9.0 | #10 | Austausch per QR-Code und Link |
 | 0.10.0 | #11 | Layouts für Handy, Tablet und Desktop |
+| 0.11.0 | #12 | Logo, Metadaten, Weiterleitung von `/wertung` |
 
 ## Entwickeln
 
@@ -80,3 +81,4 @@ Die Bildschirmfotos für den Abgleich mit `docs/walljudge-handoff/reference/scre
 
 - Dieses Projekt ist eigenständig. `src/game/engine.mjs` mit `score` gibt es hier nicht; die Boulder-Punkte berechnet `sB` in `core/scoring.mjs`. Beim Einbau in die Website ist zu prüfen, ob `score` dieselben Ergebnisse liefert (Soll: `golden.json → boulderPoints`).
 - Der Link „johannesvollmer.de“ in der Kopfzeile zeigt auf `/`.
+- `/wertung` leitet über `redirects()` in `next.config.mjs` um. Bei einem statischen Export (`output: 'export'`) muss der Webserver die Weiterleitung übernehmen.
