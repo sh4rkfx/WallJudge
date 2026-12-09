@@ -12,7 +12,7 @@ Die App ist eine Portierung des Prototyps aus `docs/walljudge-handoff/` (Auftrag
 
 ## Stand
 
-Version und Umfang stehen im [CHANGELOG](CHANGELOG.md). Jede User Story hat eine eigene Version. Jeder Pull Request und jeder Push auf `main` wird von GitHub Actions geprüft (`.github/workflows/ci.yml`): Lint, Tests, Produktions-Build und – sobald vorhanden – die Browser-Tests.
+Version und Umfang stehen im [CHANGELOG](CHANGELOG.md). Jede User Story hat eine eigene Version. Nach dem Merge auf `main` wird die oberste Version im Changelog automatisch zu Tag und GitHub-Release (`.github/workflows/release.yml`). Jeder Pull Request und jeder Push auf `main` wird von GitHub Actions geprüft (`.github/workflows/ci.yml`): Lint, Tests, Produktions-Build und – sobald vorhanden – die Browser-Tests.
 
 | Version | Story | Inhalt |
 |---|---|---|
