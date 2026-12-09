@@ -13,7 +13,7 @@ describe('Story CI: automatische Prüfung', () => {
   });
 
   it('[CI-AC2] Geprüft werden Lint, Tests und Produktions-Build – in dieser Reihenfolge, mit Skripten, die es gibt', () => {
-    expect(runs).toEqual(['npm ci', 'npm run lint', 'npm test', 'npm run build', 'npm run build:embed && test -f out/walljudge/index.html && test -d out/_next/static', 'npx playwright install --with-deps chromium', 'npm run test:e2e']);
+    expect(runs).toEqual(['npm ci', 'npm run lint', 'npm test', 'npm run build', 'npm run build:pages && test -f out/index.html && test -d out/_next/static', 'npx playwright install --with-deps chromium', 'npm run test:e2e']);
     ['lint', 'test', 'build'].forEach(s => expect(pkg.scripts[s]).toBeTruthy());
   });
 

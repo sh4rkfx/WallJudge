@@ -30,6 +30,7 @@ Version und Umfang stehen im [CHANGELOG](CHANGELOG.md). Jede User Story hat eine
 | 0.11.0 | #12 | Logo, Metadaten, Weiterleitung von `/wertung` |
 | 0.12.0 | #13 | Tastaturbedienung und Screenreader |
 | 0.13.0 | – | Statischer Export für den Einbau in johannesvollmer.de |
+| 0.14.0 | #29 | GitHub Pages |
 
 ## Entwickeln
 
@@ -80,10 +81,11 @@ Die Bildschirmfotos für den Abgleich mit `docs/walljudge-handoff/reference/scre
 4. **Jury-Protokoll:** als PDF senden oder speichern.
 5. **Austausch:** Setup und Ergebnisse per QR-Code oder WhatsApp-Link zwischen Geräten weitergeben. Die Daten stehen im Teil der Adresse hinter `#` und erreichen keinen Server.
 
-## Hinweise zum Einbau in johannesvollmer.de
+## Veröffentlichung auf GitHub Pages
 
-- Dieses Projekt ist eigenständig. `src/game/engine.mjs` mit `score` gibt es hier nicht; die Boulder-Punkte berechnet `sB` in `core/scoring.mjs`. Beim Einbau in die Website ist zu prüfen, ob `score` dieselben Ergebnisse liefert (Soll: `golden.json → boulderPoints`).
-- Der Link „johannesvollmer.de“ in der Kopfzeile zeigt auf `/`.
-- **Export:** `npm run build:embed` baut die Seite als statischen Export nach `out/`. Die Website klont einen Versions-Tag dieses Repos, ruft das Skript auf und kopiert `out/walljudge/` nach `/walljudge/` und `out/_next/` nach `/walljudge/_next/`. `NOINDEX=1 npm run build:embed` setzt „noindex, nofollow“.
-- **Neue Version übernehmen:** hier einen Tag setzen (z. B. `v0.13.0`) und ihn in der Website eintragen.
-- `/wertung` leitet nur in der eigenständigen App um (`redirects()` in `next.config.mjs`). Der statische Export kennt keine Weiterleitungen; auf der Website müsste sie der Webserver übernehmen.
+- **Adresse:** https://sh4rkfx.github.io/WallJudge/
+- **Bauen:** `npm run build:pages` erzeugt den statischen Export in `out/` (Pfad `/WallJudge`, Startseite = App).
+- **Veröffentlichen:** `.github/workflows/pages.yml` läuft bei jedem Push auf `main`: Tests, Export, Upload zu GitHub Pages. Einmalig nötig: *Settings › Pages › Source* auf „GitHub Actions“ stellen.
+- **Alte Adresse:** Austausch-Links, QR-Codes und das Jury-Protokoll nennen `johannesvollmer.de/walljudge`. Die Website leitet diese Adresse samt `#w=…` hierher weiter. Gespeicherte Wettbewerbe hängen am Browser und an der Adresse; was unter johannesvollmer.de gespeichert wurde, erscheint auf GitHub Pages nicht.
+- Der Link „johannesvollmer.de“ in der Kopfzeile führt zur Website.
+- `/wertung` leitet nur in der eigenständigen App um (`redirects()` in `next.config.mjs`).

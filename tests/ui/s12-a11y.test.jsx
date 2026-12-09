@@ -142,7 +142,7 @@ describe('Story 12: Bedienbarkeit', () => {
     const root = path.join(process.cwd(), 'src');
     const files = fs.readdirSync(root, { recursive: true }).filter(f => /\.(mjs|jsx|css)$/.test(f));
     const urls = files.flatMap(f => fs.readFileSync(path.join(root, f), 'utf8').match(/https?:\/\/[a-zA-Z0-9.-]+/g) || []);
-    expect([...new Set(urls)].sort()).toEqual(['https://johannesvollmer.de', 'https://wa.me']);
+    expect([...new Set(urls)].sort()).toEqual(['https://johannesvollmer.de', 'https://sh4rkfx.github.io', 'https://wa.me']);
     expect(fs.readFileSync(path.join(root, 'app/walljudge/page.jsx'), 'utf8').match(/@fontsource\/ibm-plex-[a-z-]+\/\d+\.css/g)).toHaveLength(7);
   });
 });

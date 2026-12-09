@@ -17,7 +17,7 @@ describe('Story 11: Logo und Kopfzeile', () => {
     expect(logos).toHaveLength(1);
     expect([logos[0].tagName.toLowerCase(), logos[0].getAttribute('viewBox'), logos[0].closest('header') !== null]).toEqual(['svg', '7.11 5.52 283.55 60.06', true]);
     const link = screen.getByRole('link', { name: 'johannesvollmer.de' });
-    expect([link.getAttribute('href'), link.parentElement.textContent]).toEqual(['/', 'johannesvollmer.de / walljudge']);
+    expect([link.getAttribute('href'), link.parentElement.textContent]).toEqual(['https://johannesvollmer.de/', 'johannesvollmer.de / walljudge']);
     expect(container.querySelector('header').firstChild.firstChild.firstChild).toBe(logos[0]);
   });
 

@@ -49,10 +49,10 @@ jobs:
         if: hashFiles('package.json') != '' && hashFiles('tests/e2e/**') == ''
         run: npm run build
 
-      # Statischer Export, wie ihn johannesvollmer.de einbindet: Seite unter out/walljudge/, Assets unter out/_next/.
-      - name: Export für die Website
+      # Statischer Export für GitHub Pages: App unter out/index.html, Assets unter out/_next/.
+      - name: Export für GitHub Pages
         if: hashFiles('package.json') != ''
-        run: npm run build:embed && test -f out/walljudge/index.html && test -d out/_next/static
+        run: npm run build:pages && test -f out/index.html && test -d out/_next/static
 
       - name: Browser für Playwright installieren
         if: hashFiles('tests/e2e/**') != ''

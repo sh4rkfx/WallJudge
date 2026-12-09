@@ -8,27 +8,28 @@ import '@fontsource/ibm-plex-mono/600.css';
 import './walljudge.css';
 import { App } from '../../walljudge/ui/App.jsx';
 
+/* Auf GitHub Pages liegt alles unter /WallJudge (next.config.mjs); Metadaten-Adressen bekommen den Pfad nicht von selbst. */
+const BASE = process.env.NEXT_PUBLIC_BASE_PATH || '';
+
 export const metadata = {
   title: 'WallJudge',
   description: 'Boulder und Lead live werten – nach den Regeln von World Climbing 2026.',
-  /* Nur im Export für die Testumgebung der Website (npm run build:embed mit NOINDEX=1). */
-  ...(process.env.NOINDEX === '1' ? { robots: { index: false, follow: false } } : {}),
   icons: {
     icon: [
-      { url: '/walljudge/icon.svg', type: 'image/svg+xml' },
-      { url: '/walljudge/icon-32.png', sizes: '32x32', type: 'image/png' },
-      { url: '/walljudge/icon-16.png', sizes: '16x16', type: 'image/png' },
-      { url: '/walljudge/icon-192.png', sizes: '192x192', type: 'image/png' },
+      { url: BASE + '/walljudge/icon.svg', type: 'image/svg+xml' },
+      { url: BASE + '/walljudge/icon-32.png', sizes: '32x32', type: 'image/png' },
+      { url: BASE + '/walljudge/icon-16.png', sizes: '16x16', type: 'image/png' },
+      { url: BASE + '/walljudge/icon-192.png', sizes: '192x192', type: 'image/png' },
     ],
-    apple: [{ url: '/walljudge/apple-touch-icon.png', sizes: '180x180', type: 'image/png' }],
+    apple: [{ url: BASE + '/walljudge/apple-touch-icon.png', sizes: '180x180', type: 'image/png' }],
   },
   openGraph: {
     title: 'WallJudge',
     description: 'Boulder und Lead live werten – nach den Regeln von World Climbing 2026.',
-    url: '/walljudge',
+    url: BASE ? BASE + '/' : '/walljudge',
     locale: 'de_DE',
     type: 'website',
-    images: [{ url: '/walljudge/icon-512.png', width: 512, height: 512, alt: 'WallJudge' }],
+    images: [{ url: BASE + '/walljudge/icon-512.png', width: 512, height: 512, alt: 'WallJudge' }],
   },
 };
 
