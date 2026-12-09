@@ -1,12 +1,17 @@
 import Link from 'next/link';
+import WallJudgePage, { metadata as walljudgeMetadata } from './walljudge/page.jsx';
 
-export const metadata = { title: 'WallJudge' };
+/* Auf GitHub Pages (PAGES=1) ist die Startseite direkt die App, sonst ein Verweis auf /walljudge. */
+const pages = process.env.PAGES === '1';
 
-/* Dieses Projekt enthält nur WallJudge. Die Startseite verweist dorthin. */
-export default function Home() {
+export const metadata = pages ? walljudgeMetadata : { title: 'WallJudge' };
+
+function Home() {
   return (
     <main style={{ padding: 24, fontFamily: 'system-ui, sans-serif' }}>
       <p><Link href="/walljudge">WallJudge – Wertung für Boulder und Lead</Link></p>
     </main>
   );
 }
+
+export default pages ? WallJudgePage : Home;

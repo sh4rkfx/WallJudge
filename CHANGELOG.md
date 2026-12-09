@@ -2,6 +2,24 @@
 
 Alle Änderungen an WallJudge. Jede User Story hat eine eigene Version ([Semantic Versioning](https://semver.org/lang/de/)): neue Funktion = Minor, Korrektur = Patch.
 
+## [0.14.0] – 2026-12-09
+
+Story #29: WallJudge auf GitHub Pages
+
+### Hinzugefügt
+
+- `npm run build:pages`: statischer Export für https://sh4rkfx.github.io/WallJudge/. Die Startseite ist dort direkt die App, alle Adressen tragen den Pfad `/WallJudge`.
+- Workflow `pages.yml` veröffentlicht den Export nach den Tests bei jedem Push auf `main`.
+
+### Geändert
+
+- Der Link „johannesvollmer.de“ in der Kopfzeile führt zur Website (https://johannesvollmer.de/).
+- Austausch-Links, QR-Codes und das Jury-Protokoll nennen weiter `johannesvollmer.de/walljudge`; die Website leitet diese Adresse samt Daten hinter `#` auf GitHub Pages weiter.
+
+### Entfernt
+
+- `npm run build:embed` (Einbau in die Website).
+
 ## [0.13.0] – 2026-12-08
 
 Einbau in johannesvollmer.de
