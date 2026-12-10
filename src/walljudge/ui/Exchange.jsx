@@ -91,7 +91,7 @@ export function Exchange({ v }) {
             <p style={css("margin: 0; font-size: 14px; line-height: 1.55; color: #555555")}>Für die Auswertung: QR-Codes der anderen Geräte scannen oder einen WhatsApp-Link antippen bzw. hier einfügen.</p>
             <button type="button" onClick={v.scanStart} style={css(v.primBtnStyle)}><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#FFFFFF" strokeWidth="1.5"><path d="M2 5V2h3M11 2h3v3M14 11v3h-3M5 14H2v-3M5 8h6"></path></svg>Mit Kamera scannen</button>
             <label style={css("display: flex; flex-direction: column; gap: 4px; font-size: 14px; color: #1A1A1A")}>Link einfügen
-              <input type="text" value="" onChange={v.onPaste} placeholder="https://johannesvollmer.de/walljudge#w=…" autoComplete="off" style={css("width: 100%; box-sizing: border-box; height: 48px; padding: 0 12px; border: 1px solid #7D8C99; border-radius: 4px; font: 400 16px 'IBM Plex Sans', sans-serif; color: #1A1A1A; background: #FFFFFF")} />
+              <input type="text" value="" onChange={v.onPaste} placeholder="https://sh4rkfx.github.io/WallJudge/#w=…" autoComplete="off" style={css("width: 100%; box-sizing: border-box; height: 48px; padding: 0 12px; border: 1px solid #7D8C99; border-radius: 4px; font: 400 16px 'IBM Plex Sans', sans-serif; color: #1A1A1A; background: #FFFFFF")} />
             </label>
             {v.hasXMsg && (
               <>

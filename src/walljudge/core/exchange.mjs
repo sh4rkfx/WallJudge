@@ -28,7 +28,10 @@ export function unpack(str) {
   throw new Error('Format');
 }
 
-export function linkOf(p) { return 'https://johannesvollmer.de/walljudge#w=' + pack(p); }
+/** Austausch-Adresse (#32). Alte Links mit johannesvollmer.de/walljudge#w= liest parseIn weiterhin ein. */
+export const LINK = 'https://sh4rkfx.github.io/WallJudge/#w=';
+
+export function linkOf(p) { return LINK + pack(p); }
 
 export function pkSetup(s) { return { v: 1, k: 's', c: s.comp, d: s.disc === 'lead' ? 'l' : 'b', r: s.round || 'quali', n: s.nB, R: s.R, l: s.disc === 'lead' ? s.limit : (s.limitB || 300), t: s.title || '', ag: s.age || '', sx: s.sex || '', a: s.athletes.map(a => [a.id, a.name || '', a.prev || 0, a.dns ? 1 : 0, bibOf(a)]) }; }
 
@@ -41,7 +44,7 @@ export function pkRes(s) {
 export function parseIn(text, s) {
   const str = String(text || '').trim();
   const m = str.match(/[#&?]w=([^\s&#]+)/) || str.match(/^w=([^\s&#]+)$/) || str.match(/^([sr]1~\S+)$/);
-  if (!m) return { tab: 'austausch', inbox: null, xMsg: 'Das ist kein Wertungs-Link. Er beginnt mit „https://johannesvollmer.de/walljudge#w=“.' };
+  if (!m) return { tab: 'austausch', inbox: null, xMsg: 'Das ist kein Wertungs-Link. Er beginnt mit „https://sh4rkfx.github.io/WallJudge/#w=“.' };
   let p; try { p = unpack(m[1]); } catch (e) { return { tab: 'austausch', inbox: null, xMsg: 'Der Link ist unvollständig oder beschädigt. Bitte erneut scannen oder senden lassen.' }; }
   if (!p || p.v !== 1 || !Array.isArray(p.a)) return { tab: 'austausch', inbox: null, xMsg: 'Der Link ist nicht lesbar – vermutlich aus einer anderen Version der App. Bitte neu senden lassen.' };
   const L = (t, warn) => ({ t: t, warn: !!warn });

@@ -19,12 +19,12 @@ const decodeQr = (q) => { const m = 4, sc = 4, n = (q.size + 2 * m) * sc; const 
   const r = jsQR(px, n, n); return r && r.data; };
 
 describe('Story 9: Austausch', () => {
-  it('[S9-AC1] Setup-Kodierung zeichengenau wie im Prototyp; Link mit /walljudge#w=', () => {
+  it('[S9-AC1] Setup-Kodierung zeichengenau wie im Prototyp; Link mit sh4rkfx.github.io/WallJudge/#w=', () => {
     const s = scenario('austausch-setup');
     expect(pkSetup(s)).toEqual(X.setup.payload);
     expect(pack(pkSetup(s))).toBe(X.setup.encoded);
     expect(linkOf(pkSetup(s))).toBe(X.setup.link);
-    expect(X.setup.link.startsWith('https://johannesvollmer.de/walljudge#w=s1~demo01~b~quali~4~14~8c~West_Cup~AK~weiblich~')).toBe(true);
+    expect(X.setup.link.startsWith('https://sh4rkfx.github.io/WallJudge/#w=s1~demo01~b~quali~4~14~8c~West_Cup~AK~weiblich~')).toBe(true);
   });
 
   it('[S9-AC1] Boulder-Ergebnisse zeichengenau', () => {
@@ -60,7 +60,7 @@ describe('Story 9: Austausch', () => {
   });
 
   it.each(['s2~x~b~quali~4~14~8c~~~~', 'r1~demo01~b~Kim~0~0~01~1zz', 's1~demo01~b~quali~4~14~8c~~~~1Anna', 'x1~a~b', '', '   '])('[S9-AC3] Unbekanntes oder beschädigtes Format „%s“ führt nie zu einer Vorschau', (raw) => {
-    const r = parseIn(raw ? 'https://johannesvollmer.de/walljudge#w=' + raw : raw, scenario('eingabe'));
+    const r = parseIn(raw ? 'https://sh4rkfx.github.io/WallJudge/#w=' + raw : raw, scenario('eingabe'));
     expect(r.inbox).toBe(null);
     expect(r.xMsg).not.toBe('');
   });
@@ -68,12 +68,12 @@ describe('Story 9: Austausch', () => {
   it('[S9-AC4] Referenztest 05: Alte /wertung-Links werden gelesen und ergeben dieselbe Vorschau', () => {
     const s = scenario('eingabe');
     const link = linkOf(pkSetup(s)), old = link.replace('/walljudge#', '/wertung#');
-    expect(link.startsWith('https://johannesvollmer.de/walljudge#w=')).toBe(true);
+    expect(link.startsWith('https://sh4rkfx.github.io/WallJudge/#w=')).toBe(true);
     const a = parseIn(link, s), b = parseIn(old, s);
     expect(!!a.inbox && !!b.inbox).toBe(true);
     expect(JSON.stringify(a.inbox)).toBe(JSON.stringify(b.inbox));
     expect(!!parseIn(X.legacyLink.input, s).inbox).toBe(X.legacyLink.accepted);
-    expect(parseIn('hallo', s).xMsg).toBe('Das ist kein Wertungs-Link. Er beginnt mit „https://johannesvollmer.de/walljudge#w=“.');
+    expect(parseIn('hallo', s).xMsg).toBe('Das ist kein Wertungs-Link. Er beginnt mit „https://sh4rkfx.github.io/WallJudge/#w=“.');
   });
 
   it('[S9-AC5] Ein Link beim Öffnen führt nur zur Vorschau – übernommen wird nichts', () => {
@@ -144,7 +144,7 @@ describe('Story 9: Austausch', () => {
 
   it('[S9-AC8] Referenztest 04: Ergebnisse eines anderen Wettbewerbs lassen sich nicht übernehmen', () => {
     const d = device(Object.assign(scenario('eingabe'), { comp: 'zzz' }));
-    d.S.upd(parseIn('https://johannesvollmer.de/walljudge#w=' + X.boulderResults.encoded, d.S.st()));
+    d.S.upd(parseIn('https://sh4rkfx.github.io/WallJudge/#w=' + X.boulderResults.encoded, d.S.st()));
     expect([d.v().inTitle, d.v().inOk, lines(d)[1]]).toEqual(['Lässt sich nicht übernehmen', false, 'Gehört zu einem anderen Wettbewerb oder Setup. Beide Geräte brauchen dasselbe Setup – verteile es zuerst von hier aus.']);
     const before = JSON.stringify(d.S.st().athletes);
     d.v().inDo();
@@ -217,7 +217,7 @@ describe('Story 9: Austausch', () => {
   });
 
   it('[S9-AC10] Der QR-Code ist dekodierbar und enthält den Link', () => {
-    for (const link of [X.setup.link, 'https://johannesvollmer.de/walljudge#w=' + X.boulderResults.encoded, 'https://johannesvollmer.de/walljudge#w=' + X.leadResults.encoded, 'Größe: ä€']) {
+    for (const link of [X.setup.link, 'https://sh4rkfx.github.io/WallJudge/#w=' + X.boulderResults.encoded, 'https://sh4rkfx.github.io/WallJudge/#w=' + X.leadResults.encoded, 'Größe: ä€']) {
       const q = qrMake(link);
       expect(q.size).toBe(q.ver * 4 + 17);
       expect(decodeQr(q)).toBe(link);
@@ -262,7 +262,7 @@ describe('Story 9: Austausch', () => {
     const setup = device(scenario('austausch-setup')).v();
     expect(decodeURIComponent(setup.waHref.slice('https://wa.me/?text='.length))).toBe('Setup West Cup Boulder • AK weiblich (Qualifikation). Antippen zum Übernehmen:\n' + X.setup.link);
     const res = device(scenario('austausch')).v();
-    expect(decodeURIComponent(res.waHref.slice('https://wa.me/?text='.length))).toBe('Wertung West Cup Boulder • AK weiblich – B1, B2 von Kim Berger (Zwischenstand). Antippen zum Einlesen:\nhttps://johannesvollmer.de/walljudge#w=' + X.boulderResults.encoded);
+    expect(decodeURIComponent(res.waHref.slice('https://wa.me/?text='.length))).toBe('Wertung West Cup Boulder • AK weiblich – B1, B2 von Kim Berger (Zwischenstand). Antippen zum Einlesen:\nhttps://sh4rkfx.github.io/WallJudge/#w=' + X.boulderResults.encoded);
     expect([res.outTitle, res.outText, res.outNeedName]).toEqual(['Meine Ergebnisse übergeben: B1, B2', 'Der Auswerter scannt den Code oder bekommt den Link per WhatsApp. Noch nicht unterschrieben: Er sieht die Werte als Zwischenstand.', true]);
     expect([setup.outTitle, setup.outText]).toEqual(['Setup an die Schiedsrichter verteilen', 'Athleten, Runde und Boulder für alle Geräte. Erst danach passen die Ergebnisse zusammen.']);
   });
@@ -329,7 +329,7 @@ describe('Story 9: Austausch', () => {
     d.v().onPaste({ target: { value: '' } });
     expect(d.v().xMsg).toBe('');
     d.v().onPaste({ target: { value: 'https://example.org/irgendein/langer/link/ohne/daten' } });
-    expect(d.v().xMsg).toBe('Das ist kein Wertungs-Link. Er beginnt mit „https://johannesvollmer.de/walljudge#w=“.');
+    expect(d.v().xMsg).toBe('Das ist kein Wertungs-Link. Er beginnt mit „https://sh4rkfx.github.io/WallJudge/#w=“.');
   });
 
   it('[S9-AC14] Der Quelltext sendet nichts: kein fetch, kein XMLHttpRequest, kein sendBeacon, kein WebSocket, keine API-Route', () => {
@@ -337,6 +337,6 @@ describe('Story 9: Austausch', () => {
     const files = fs.readdirSync(root, { recursive: true }).filter(f => /\.(mjs|jsx|js|ts|tsx)$/.test(f));
     files.forEach(f => expect([f, /\bfetch\(|XMLHttpRequest|sendBeacon|WebSocket|EventSource|'use server'/.test(fs.readFileSync(path.join(root, f), 'utf8'))]).toEqual([f, false]));
     expect(files.filter(f => /(^|[\\/])api[\\/]|route\.(js|mjs|ts)$/.test(f))).toEqual([]);
-    expect(fs.readFileSync(path.join(root, 'walljudge/core/exchange.mjs'), 'utf8')).toContain("'https://johannesvollmer.de/walljudge#w='");
+    expect(fs.readFileSync(path.join(root, 'walljudge/core/exchange.mjs'), 'utf8')).toContain("'https://sh4rkfx.github.io/WallJudge/#w='");
   });
 });

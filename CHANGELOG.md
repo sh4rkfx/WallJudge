@@ -2,6 +2,20 @@
 
 Alle Änderungen an WallJudge. Jede User Story hat eine eigene Version ([Semantic Versioning](https://semver.org/lang/de/)): neue Funktion = Minor, Korrektur = Patch.
 
+## [0.15.0] – 2026-12-10
+
+Story #32: Austausch-Links und Jury-Protokoll zeigen auf GitHub Pages
+
+### Geändert
+
+- Austausch-Links und QR-Codes beginnen mit `https://sh4rkfx.github.io/WallJudge/#w=`. Die Website leitet `/walljudge` ab dem Livegang nicht mehr weiter.
+- Fußzeile und Metadaten des Jury-Protokolls nennen `sh4rkfx.github.io/WallJudge/`.
+- Hinweistext und Platzhalter im Austausch nennen die neue Adresse.
+
+### Unverändert
+
+- Links mit der alten Adresse `https://johannesvollmer.de/walljudge#w=…` lassen sich weiterhin einfügen und einlesen. Antippen oder Scannen öffnet sie aber nicht mehr.
+
 ## [0.14.0] – 2026-12-09
 
 Story #29: WallJudge auf GitHub Pages

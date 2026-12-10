@@ -31,6 +31,7 @@ Version und Umfang stehen im [CHANGELOG](CHANGELOG.md). Jede User Story hat eine
 | 0.12.0 | #13 | Tastaturbedienung und Screenreader |
 | 0.13.0 | – | Statischer Export für den Einbau in johannesvollmer.de |
 | 0.14.0 | #29 | GitHub Pages |
+| 0.15.0 | #32 | Links und Jury-Protokoll auf GitHub Pages |
 
 ## Entwickeln
 
@@ -86,6 +87,6 @@ Die Bildschirmfotos für den Abgleich mit `docs/walljudge-handoff/reference/scre
 - **Adresse:** https://sh4rkfx.github.io/WallJudge/
 - **Bauen:** `npm run build:pages` erzeugt den statischen Export in `out/` (Pfad `/WallJudge`, Startseite = App).
 - **Veröffentlichen:** `.github/workflows/pages.yml` läuft bei jedem Push auf `main`: Tests, Export, Upload zu GitHub Pages. Einmalig nötig: *Settings › Pages › Source* auf „GitHub Actions“ stellen.
-- **Alte Adresse:** Austausch-Links, QR-Codes und das Jury-Protokoll nennen `johannesvollmer.de/walljudge`. Die Website leitet diese Adresse samt `#w=…` hierher weiter. Gespeicherte Wettbewerbe hängen am Browser und an der Adresse; was unter johannesvollmer.de gespeichert wurde, erscheint auf GitHub Pages nicht.
+- **Austausch-Adresse:** Austausch-Links, QR-Codes und das Jury-Protokoll nennen `sh4rkfx.github.io/WallJudge/` (#32). Links mit der früheren Adresse `johannesvollmer.de/walljudge#w=…` lassen sich weiterhin einfügen; die Website leitet diese Adresse nicht mehr weiter.
 - Der Link „johannesvollmer.de“ in der Kopfzeile führt zur Website.
 - `/wertung` leitet nur in der eigenständigen App um (`redirects()` in `next.config.mjs`).

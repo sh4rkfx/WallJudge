@@ -53,9 +53,9 @@ test('[S9-AC14] [S9-AC9] Durchlauf mit zwei Geräten: Setup verteilen, werten, u
   await chief.getByRole('tab', { name: 'Austausch' }).click();
   await expect(chief.getByRole('img', { name: 'QR-Code: Setup' })).toBeVisible();
   const setupLink = await linkOf(chief);
-  expect(setupLink).toMatch(/^https:\/\/johannesvollmer\.de\/walljudge#w=s1~/);
+  expect(setupLink).toMatch(/^https:\/\/sh4rkfx\.github\.io\/WallJudge\/#w=s1~/);
   /* Schiedsrichter: Setup per Link übernehmen, Boulder 2 wählen und werten */
-  await judge.goto(setupLink.replace('https://johannesvollmer.de', 'http://localhost:3210'));
+  await judge.goto(setupLink.replace('https://sh4rkfx.github.io/WallJudge/', 'http://localhost:3210/walljudge'));
   await judge.getByRole('button', { name: 'Setup übernehmen' }).click();
   const pick = judge.getByRole('group', { name: 'Welche Boulder wertest du auf diesem Gerät?' });
   await pick.getByLabel(/Dein Name/).fill('Kim Berger');
