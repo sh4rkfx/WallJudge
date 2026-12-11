@@ -4,7 +4,13 @@ import path from 'node:path';
 import { mk, initialState, derive } from '../src/walljudge/core/model.mjs';
 
 export const HANDOFF = path.join(process.cwd(), 'docs/walljudge-handoff/reference');
-export const golden = JSON.parse(fs.readFileSync(path.join(HANDOFF, 'golden/golden.json'), 'utf8'));
+/* Die Vorlagen nennen noch die alte Adresse johannesvollmer.de/walljudge; seit #32 gilt GitHub Pages.
+   Beide Adressen sind gleich lang, so bleiben die Beispiel-PDFs bis auf diese Stelle Byte für Byte gültig. */
+export const OLD_ADDR = 'johannesvollmer.de/walljudge', NEW_ADDR = 'sh4rkfx.github.io/WallJudge/';
+const OLD_LINK = 'https://johannesvollmer.de/walljudge#w=', NEW_LINK = 'https://sh4rkfx.github.io/WallJudge/#w=';
+export const golden = JSON.parse(fs.readFileSync(path.join(HANDOFF, 'golden/golden.json'), 'utf8').replaceAll(OLD_LINK, NEW_LINK));
+/** Beispiel-PDF aus der Vorlage, mit der neuen Adresse (#32). */
+export const refPdf = (n) => Buffer.from(fs.readFileSync(path.join(HANDOFF, 'pdf-beispiele', n)).toString('latin1').replaceAll(OLD_ADDR, NEW_ADDR), 'latin1');
 
 export function bibs(list, nums) { list.forEach((a, i) => { a.bib = nums[i] ? String(nums[i]) : ''; }); return list; }
 

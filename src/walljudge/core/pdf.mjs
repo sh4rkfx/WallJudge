@@ -185,7 +185,7 @@ export function pdfBytes(s, now) {
   pages.forEach((pg, i) => {
     cur = pg;
     ln(M, FOOT - 6, RX, FOOT - 6, 0.5);
-    txt(M, FOOT - 18, 'Erstellt mit WallJudge · johannesvollmer.de/walljudge · ' + dDate(at) + ', ' + dTime(at) + ' Uhr', { size: 7.5, color: GREY });
+    txt(M, FOOT - 18, 'Erstellt mit WallJudge · sh4rkfx.github.io/WallJudge/ · ' + dDate(at) + ', ' + dTime(at) + ' Uhr', { size: 7.5, color: GREY });
     txt(RX, FOOT - 18, 'Seite ' + (i + 1) + ' von ' + pages.length, { size: 7.5, color: GREY, right: true });
   });
   /* Datei zusammensetzen */
@@ -196,7 +196,7 @@ export function pdfBytes(s, now) {
   objs.push('<< /Type /Pages /Kids [' + kids + '] /Count ' + pages.length + ' >>');
   objs.push('<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>');
   objs.push('<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>');
-  objs.push('<< /Title (' + esc('Jury-Protokoll ' + title) + ') /Author (' + esc(sg.name || '') + ') /Producer (WallJudge, johannesvollmer.de/walljudge) /CreationDate (' + pd + ') >>');
+  objs.push('<< /Title (' + esc('Jury-Protokoll ' + title) + ') /Author (' + esc(sg.name || '') + ') /Producer (WallJudge, sh4rkfx.github.io/WallJudge/) /CreationDate (' + pd + ') >>');
   pages.forEach(pg => {
     const body = pg.join('\n');
     objs.push('<< /Length ' + body.length + ' >>\nstream\n' + body + '\nendstream');

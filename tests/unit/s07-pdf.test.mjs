@@ -7,9 +7,9 @@ import { pdfLogo } from '../../src/walljudge/core/pdf-logo.mjs';
 import { pdfSend } from '../../src/walljudge/browser.mjs';
 import { mk } from '../../src/walljudge/core/model.mjs';
 import { device } from '../helpers.mjs';
-import { scenario, sampleSig, golden, SIGNED_AT, AMEND_AT, HANDOFF } from '../fixtures.mjs';
+import { scenario, sampleSig, golden, SIGNED_AT, AMEND_AT, refPdf } from '../fixtures.mjs';
 
-const ref = (n) => fs.readFileSync(path.join(HANDOFF, 'pdf-beispiele', n));
+const ref = refPdf;
 const text = (bytes) => Buffer.from(bytes).toString('latin1');
 /* Zeitpunkt der Unterschrift aus der Vorlage (dort stand die Uhr des Erzeugers) */
 const created = (buf) => { const m = text(buf).match(/CreationDate \(D:(\d{4})(\d\d)(\d\d)(\d\d)(\d\d)(\d\d)\)/); return new Date(+m[1], m[2] - 1, +m[3], +m[4], +m[5], +m[6]).getTime(); };
@@ -34,7 +34,7 @@ describe('Story 7: Jury-Protokoll (PDF)', () => {
   it('[S7-AC1] Ohne Unterschrift gilt der übergebene Zeitpunkt – kein Griff zur Uhr', () => {
     const s = Object.assign(scenario('eingabe'), { sel: null });
     const at = new Date(2026, 5, 1, 9, 30).getTime();
-    expect(text(pdfBytes(s, at))).toContain('Erstellt mit WallJudge \xb7 johannesvollmer.de/walljudge \xb7 01.06.2026, 09:30 Uhr');
+    expect(text(pdfBytes(s, at))).toContain('Erstellt mit WallJudge \xb7 sh4rkfx.github.io/WallJudge/ \xb7 01.06.2026, 09:30 Uhr');
     expect(Buffer.from(pdfBytes(s, at)).equals(Buffer.from(pdfBytes(s, at)))).toBe(true);
     expect(fs.readFileSync(path.join(process.cwd(), 'src/walljudge/core/pdf.mjs'), 'utf8')).not.toMatch(/Date\.now|window|document/);
   });
@@ -72,7 +72,7 @@ describe('Story 7: Jury-Protokoll (PDF)', () => {
   it('[S7-AC3] Jede Seite trägt die Fußzeile mit „Seite x von y“', () => {
     const t = text(pdfBytes(many(60), 0));
     [1, 2, 3, 4].forEach(i => expect(t).toContain('(Seite ' + i + ' von 4) Tj'));
-    expect(t.split('Erstellt mit WallJudge \xb7 johannesvollmer.de/walljudge \xb7 07.12.2026, 19:05 Uhr').length - 1).toBe(4);
+    expect(t.split('Erstellt mit WallJudge \xb7 sh4rkfx.github.io/WallJudge/ \xb7 07.12.2026, 19:05 Uhr').length - 1).toBe(4);
     expect(text(pdfBytes(examples['b4.pdf'](), 0))).toContain('(Seite 1 von 1) Tj');
   });
 
